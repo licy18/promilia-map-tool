@@ -148,7 +148,8 @@ function createOfficialCaptureHtml(point) {
     const entries = point.capture?.entries || [];
     if (entries.length === 0) return '';
     const items = entries.map(entry => {
-        const probability = entry.probabilityPercent || '未知概率';
+        const period = (entry.timeKeys || []).map(key => ({ '1': '白天', '2': '夜晚' }[key] || `时段${key}`)).join('、');
+        const probability = `${period ? `${period} ` : ''}配置池概率 ${entry.probabilityPercent || '未知'}`;
         const enemyNames = entry.enemyNames?.length ? ` / ${entry.enemyNames.join('、')}` : '';
         const weight = entry.weights?.length ? ` (${entry.weights.join('、')})` : '';
         return `

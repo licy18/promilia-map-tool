@@ -1,0 +1,2366 @@
+{
+  "client": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data",
+  "packageVersion": "2160028",
+  "manifest": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\.res\\default_package\\ManifestFiles\\30_default_package_2160028.bytes",
+  "manifestSha256": "9792ee4581b62921d3f76d6935bdefeeced84ca65265f796a1f0ec8bdafcd0c6",
+  "textures": [
+    {
+      "name": "tex_miniMap_100000_0_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 679868893140427359,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_0_0",
+      "bundleIndex": 225958,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\6yjhgbh5ktinavvnqpbezg.r",
+      "fileOffset": 4980254,
+      "fileSize": 125012,
+      "sliceSha256": "b125c4a2976d2e808af2e4a0ad10d269eb82c2c6b727216cf8a5cdbbae740d22",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_0_0.png",
+      "sha256": "f524fc462441985734862044aadf10453d0160706fecff89f0a1e54484cf94c3"
+    },
+    {
+      "name": "tex_miniMap_100000_0_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4014895566593005331,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_0_1",
+      "bundleIndex": 225959,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iujvzjihndpsvtmppkug.r",
+      "fileOffset": 0,
+      "fileSize": 555155,
+      "sliceSha256": "3cb316613ab05b44bba8783d7011bc274b3c53a15fb5fec4e0516e4076a60aff",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_0_1.png",
+      "sha256": "86b89b512c645e83a7aff3630850807e6bb1ed858494a823016b976f3eaf56c7"
+    },
+    {
+      "name": "tex_miniMap_100000_0_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3458137351938438819,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_0_2",
+      "bundleIndex": 225960,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iujvzjihndpsvtmppkug.r",
+      "fileOffset": 555155,
+      "fileSize": 757518,
+      "sliceSha256": "64e811a2a49ccde1fa0d7636ea40147cfbfa0482afd125a59cebf2bdec438f1f",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_0_2.png",
+      "sha256": "12326fd7f4636c0870b64476a6eeee7d8885f0dbb9c791e7213a3e75826120ad"
+    },
+    {
+      "name": "tex_miniMap_100000_0_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -7668193642742577483,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_0_3",
+      "bundleIndex": 225961,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iujvzjihndpsvtmppkug.r",
+      "fileOffset": 1312673,
+      "fileSize": 757384,
+      "sliceSha256": "3d9579fd77f82dd92c4ba0d97ded82a5b61a380fff5b6f983caff81cd3e1fea1",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_0_3.png",
+      "sha256": "775f5b75bd0caa2c31649d8731928a4be92034ae824e73605725031cf516d9e3"
+    },
+    {
+      "name": "tex_miniMap_100000_0_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 2278522957002992796,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_0_4",
+      "bundleIndex": 225962,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iujvzjihndpsvtmppkug.r",
+      "fileOffset": 2070057,
+      "fileSize": 717342,
+      "sliceSha256": "8ac265718f92685688447afe1b47add061f163611b0a123015b0617d40146092",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_0_4.png",
+      "sha256": "65473fa2251dae229b2c595fd040c2fde2f48e2a60c2b0b859a0aed1a3be087f"
+    },
+    {
+      "name": "tex_miniMap_100000_0_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3824120393163318989,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_0_5",
+      "bundleIndex": 225963,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iujvzjihndpsvtmppkug.r",
+      "fileOffset": 2787399,
+      "fileSize": 802771,
+      "sliceSha256": "3f409ba81d90f6dd21c3709c4e7c70b4e602a507c1e397a60f2f55687c521831",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_0_5.png",
+      "sha256": "8b862bab1b72f2ea88eb6822bc7e0606f2290eb50a8a63649d30acd9f1655f5a"
+    },
+    {
+      "name": "tex_miniMap_100000_0_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -2863832047641690952,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_0_6",
+      "bundleIndex": 225964,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iujvzjihndpsvtmppkug.r",
+      "fileOffset": 3590170,
+      "fileSize": 436178,
+      "sliceSha256": "2847bc43bd8e3dbeffc8addc45822a07caa251b5487940d386e7fdcd4aea3fa1",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_0_6.png",
+      "sha256": "54291f18ed44b315116429a6b124a0291bd09f4a35bb12f35f3e1497c71a256e"
+    },
+    {
+      "name": "tex_miniMap_100000_0_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -5058895111805241048,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_0_7",
+      "bundleIndex": 225965,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iujvzjihndpsvtmppkug.r",
+      "fileOffset": 4026348,
+      "fileSize": 204940,
+      "sliceSha256": "3858036bc72edc1da42885e3ced08602551c5f5b8856591e85bf3812806c6b8c",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_0_7.png",
+      "sha256": "002faa2862650e0332bced8650962f820551c4f5d2da78a597ce970155a7f605"
+    },
+    {
+      "name": "tex_miniMap_100000_1_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4403925026077112123,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_1_0",
+      "bundleIndex": 225966,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iujvzjihndpsvtmppkug.r",
+      "fileOffset": 4231288,
+      "fileSize": 632867,
+      "sliceSha256": "3ae99154cd2418b27c9a63f82782e9c1f79b335c52a142801a051cd90ae42ee5",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_1_0.png",
+      "sha256": "9d155c97070b4a94bcfa5974d19c809c74779d670a7706b82d831ce7b09bc296"
+    },
+    {
+      "name": "tex_miniMap_100000_1_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -7958018535280239106,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_1_1",
+      "bundleIndex": 225967,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iy5px9dero9yvhm6dzvlw.r",
+      "fileOffset": 0,
+      "fileSize": 731850,
+      "sliceSha256": "29d002b5209aee878a3c179e59664f558a8d088120b4018812c1f0eb98772af7",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_1_1.png",
+      "sha256": "2d03d01b3eedfc7dbcdf8bcb4e29ba9cc6ffa42f758ea542e89332da76d59ef9"
+    },
+    {
+      "name": "tex_miniMap_100000_1_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -1059679975364544879,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_1_2",
+      "bundleIndex": 225968,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iy5px9dero9yvhm6dzvlw.r",
+      "fileOffset": 731850,
+      "fileSize": 767361,
+      "sliceSha256": "6f5d615ea8bccd376d0faa16f628f975f82a35f70b6acfc763e4348bb2555bde",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_1_2.png",
+      "sha256": "d454ce1800a524506a07a7fa97a355064a89479003eee11adc4f41fbc6b0a155"
+    },
+    {
+      "name": "tex_miniMap_100000_1_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -9010728219846464713,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_1_3",
+      "bundleIndex": 225969,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iy5px9dero9yvhm6dzvlw.r",
+      "fileOffset": 1499211,
+      "fileSize": 773006,
+      "sliceSha256": "46a1047019b066e5557df0671c0679d1eb208c36ec0cc0b8ec99d37b68c66bda",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_1_3.png",
+      "sha256": "259581d232d30ad5451cbde3cf08279769abf1278a1f1f08500e8c00e6251a1c"
+    },
+    {
+      "name": "tex_miniMap_100000_1_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 3809101453266088532,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_1_4",
+      "bundleIndex": 225970,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iy5px9dero9yvhm6dzvlw.r",
+      "fileOffset": 2272217,
+      "fileSize": 750348,
+      "sliceSha256": "e71a8bd38956c85e10f7f4c5f184545a4b557c0b0376d68b209f5e38c1a9598f",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_1_4.png",
+      "sha256": "8004704c24117a9712ebd8e1695990b1a16569461dd9926be398a6838ea32ef5"
+    },
+    {
+      "name": "tex_miniMap_100000_1_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 364971856729204628,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_1_5",
+      "bundleIndex": 225971,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iy5px9dero9yvhm6dzvlw.r",
+      "fileOffset": 3022565,
+      "fileSize": 717837,
+      "sliceSha256": "e714aa11109478ff63311afd7aba57e027cb27f3c60e9f3c711346cf9b9067ae",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_1_5.png",
+      "sha256": "c34905fcebf856a96bbaa3d90614cb46143a62654782f4ec8f863f948bd5cbbb"
+    },
+    {
+      "name": "tex_miniMap_100000_1_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -6382969185321589522,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_1_6",
+      "bundleIndex": 225972,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\iy5px9dero9yvhm6dzvlw.r",
+      "fileOffset": 3740402,
+      "fileSize": 734572,
+      "sliceSha256": "290e1149cee328f8f4f6955063f3554e5b56f34a40b65f4ca8b6941260349408",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_1_6.png",
+      "sha256": "4ff088b04f5b61d6bcee7764ec43d8468a2fc165e6b19de3bfd8b98c265d0854"
+    },
+    {
+      "name": "tex_miniMap_100000_1_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -8051602386723809193,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_1_7",
+      "bundleIndex": 225973,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qckue3kbbaker0hyml9xlw.r",
+      "fileOffset": 0,
+      "fileSize": 768002,
+      "sliceSha256": "865b230b2ac876fb52efde83cb86db23cfd1f022cfebcd2285b7aa4656cc82f5",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_1_7.png",
+      "sha256": "45d7411fcf06cd788bb3f13a6764fc4fdf02180e34474952dd4efc0c41098984"
+    },
+    {
+      "name": "tex_miniMap_100000_2_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4377271543169716376,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_2_0",
+      "bundleIndex": 225974,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qckue3kbbaker0hyml9xlw.r",
+      "fileOffset": 768002,
+      "fileSize": 719473,
+      "sliceSha256": "81667b257fc35339f946befbf0190157bef4d3ca93dc142b706285539df66a80",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_2_0.png",
+      "sha256": "127e9f8d8cbdab552ba74109902f9b6cccf26c43068fa0d5accff4fc27f8f7f8"
+    },
+    {
+      "name": "tex_miniMap_100000_2_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 7504978095538641831,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_2_1",
+      "bundleIndex": 225975,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qckue3kbbaker0hyml9xlw.r",
+      "fileOffset": 1487475,
+      "fileSize": 828251,
+      "sliceSha256": "785f752a5b198a95c739890eac3cce0ed93ef8e3ee84f8693dc9854b7e836ffc",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_2_1.png",
+      "sha256": "765e1840e190c7e94ad6dc5d117e5df9f4c7d6ed567afcfc20170f75383ab0ca"
+    },
+    {
+      "name": "tex_miniMap_100000_2_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -7386213031265108643,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_2_2",
+      "bundleIndex": 225976,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qckue3kbbaker0hyml9xlw.r",
+      "fileOffset": 2315726,
+      "fileSize": 847474,
+      "sliceSha256": "e22d8900a6558547be5af72f5df5a6bf7bf6f62a58475dd6d778aac3c124a579",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_2_2.png",
+      "sha256": "5cf882355fe8e4b8552a4fe264691b7f0ecd07d244d9ae971ccdc7a35e85b39a"
+    },
+    {
+      "name": "tex_miniMap_100000_2_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 1008545158339351812,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_2_3",
+      "bundleIndex": 225977,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qckue3kbbaker0hyml9xlw.r",
+      "fileOffset": 3163200,
+      "fileSize": 850529,
+      "sliceSha256": "77825e91ebfb8f93ae769d296cd0bcbe90da15a29e2de75bc2b6edede42f98db",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_2_3.png",
+      "sha256": "0e7aa8d0776ab2b4956d86404c9c569a956aea140511f3af82fc900ddd92d4cf"
+    },
+    {
+      "name": "tex_miniMap_100000_2_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -8177446694205041133,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_2_4",
+      "bundleIndex": 225978,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qckue3kbbaker0hyml9xlw.r",
+      "fileOffset": 4013729,
+      "fileSize": 871936,
+      "sliceSha256": "3fb7459341db95887761db81bc4f896db9e0ea4533144a1e0f30d7e34bb6f779",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_2_4.png",
+      "sha256": "9ee5ed3b71c2e2b74b7ab5dd9609dfbee18f35e795a0f7c02db119a315c9ef1a"
+    },
+    {
+      "name": "tex_miniMap_100000_2_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 5612023325076555390,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_2_5",
+      "bundleIndex": 225979,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\7wjgw3xia0tx3xqxuz1oya.r",
+      "fileOffset": 0,
+      "fileSize": 798852,
+      "sliceSha256": "6926f27ddc3b359477b43a4cde410fa40cbf184fce430fafa425b9dcd82cfa09",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_2_5.png",
+      "sha256": "cc3d8a19661c1952553743295737612b012a73421ff76295dd93f2010060ca0c"
+    },
+    {
+      "name": "tex_miniMap_100000_2_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 78684708084218282,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_2_6",
+      "bundleIndex": 225980,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\7wjgw3xia0tx3xqxuz1oya.r",
+      "fileOffset": 798852,
+      "fileSize": 828350,
+      "sliceSha256": "8988de7954a7be13df1cf5ca1aa73d1ce954f4a8505de3e9a1ef95f509328435",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_2_6.png",
+      "sha256": "0cadac9e7dea99a1ec7366dc8a57b809b2e3fb0abe5ba1d98765617d5b133d19"
+    },
+    {
+      "name": "tex_miniMap_100000_2_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -1982969178681700617,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_2_7",
+      "bundleIndex": 225981,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\7wjgw3xia0tx3xqxuz1oya.r",
+      "fileOffset": 1627202,
+      "fileSize": 779183,
+      "sliceSha256": "ff71822b56e157bdca01f4e25b0886ee4b0bce11cffdcf7e9fa4193472d70835",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_2_7.png",
+      "sha256": "80559f8c89e6d021f35880b015abd08c6ca001263049f0348db112d78336f4c6"
+    },
+    {
+      "name": "tex_miniMap_100000_3_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 818670141796714919,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_3_0",
+      "bundleIndex": 225982,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\7wjgw3xia0tx3xqxuz1oya.r",
+      "fileOffset": 2406385,
+      "fileSize": 827316,
+      "sliceSha256": "da99e7cd7019455849799a8739205c30356d3a46cbbf88e78cd0a1e16bca189a",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_3_0.png",
+      "sha256": "c77ac141d903a6cf8818fc41938dd79dad3f5d3f6b6002b092284ad793163866"
+    },
+    {
+      "name": "tex_miniMap_100000_3_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 3947269374671313853,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_3_1",
+      "bundleIndex": 225983,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\7wjgw3xia0tx3xqxuz1oya.r",
+      "fileOffset": 3233701,
+      "fileSize": 890587,
+      "sliceSha256": "f8d7e840f878bbdda8fc7ce34b846ffefe6f31b769ca488f5e205656a09168a1",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_3_1.png",
+      "sha256": "002045bd0f99f7910388e49bb66fd3f579e4c9050b0ea4c21c714b14820e4847"
+    },
+    {
+      "name": "tex_miniMap_100000_3_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 6754186780883711258,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_3_2",
+      "bundleIndex": 225984,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\7wjgw3xia0tx3xqxuz1oya.r",
+      "fileOffset": 4124288,
+      "fileSize": 919284,
+      "sliceSha256": "3ea1fdb44cccdb053c1c84ffb0ca1b1213bed97e7a0edc2826f17667a507a8b4",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_3_2.png",
+      "sha256": "e583794754b21ed87b59ffbedb649bd54c9496592db407430863aaa1ed7c6b18"
+    },
+    {
+      "name": "tex_miniMap_100000_3_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -2504481472637020858,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_3_3",
+      "bundleIndex": 225985,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\zibi1alcntipt0oa9ydaw.r",
+      "fileOffset": 0,
+      "fileSize": 720728,
+      "sliceSha256": "566a910c15359e8175854927699814f1c18395b12b0b70ee8409c7918fb47fd1",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_3_3.png",
+      "sha256": "f417571ed63c9686016aee3bac8b876fbbd8505cae41aa50e3c6503c80f138f2"
+    },
+    {
+      "name": "tex_miniMap_100000_3_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 7560158969821674339,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_3_4",
+      "bundleIndex": 225986,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\zibi1alcntipt0oa9ydaw.r",
+      "fileOffset": 720728,
+      "fileSize": 651536,
+      "sliceSha256": "4cd4ff4ecd3a0ec2e327adf59273b8cf339a40501e06e1b66a2475126c8807d0",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_3_4.png",
+      "sha256": "2ba2f0e104eac1a8d133b9609d4abf72ae7798fc5753b2270538c8aac5e42e29"
+    },
+    {
+      "name": "tex_miniMap_100000_3_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 8072639902050248272,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_3_5",
+      "bundleIndex": 225987,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\zibi1alcntipt0oa9ydaw.r",
+      "fileOffset": 1372264,
+      "fileSize": 907693,
+      "sliceSha256": "11c4fd0b2b6144d8abcfe35de94c0eda9489c311e7df11505f4057bab60f347b",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_3_5.png",
+      "sha256": "b6f00239be75d5c54409387261bec8043734a077ef05c18ccc0c18b69d27c317"
+    },
+    {
+      "name": "tex_miniMap_100000_3_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 7540960451852275293,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_3_6",
+      "bundleIndex": 225988,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\zibi1alcntipt0oa9ydaw.r",
+      "fileOffset": 2279957,
+      "fileSize": 879087,
+      "sliceSha256": "f51e63e1e24749f4fad2e5f15af590ed725d0361f2f49ea76e1fb643dbe7f4cb",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_3_6.png",
+      "sha256": "b0700e42461ec56b516b4b20e00048b2f191fd057010b2c6b9571dc8e21d0529"
+    },
+    {
+      "name": "tex_miniMap_100000_3_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4853881285964107468,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_3_7",
+      "bundleIndex": 225989,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\zibi1alcntipt0oa9ydaw.r",
+      "fileOffset": 3159044,
+      "fileSize": 787080,
+      "sliceSha256": "56fa155adf5cda2a49861a3c0f49369515f85c2e46878965aefae2ff8280b43c",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_3_7.png",
+      "sha256": "9d710207cf8fbe53b7c4e5a7f74fea3ef4a66f54ee29f75fe2ebb5a0893415f1"
+    },
+    {
+      "name": "tex_miniMap_100000_4_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -5537967079278752259,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_4_0",
+      "bundleIndex": 225990,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\zibi1alcntipt0oa9ydaw.r",
+      "fileOffset": 3946124,
+      "fileSize": 782906,
+      "sliceSha256": "7f73ae4bb0f55c0551615254dc8d1d8bd2808314394f495ef6a33e888c93aab7",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_4_0.png",
+      "sha256": "f2aa341a7948880f83702c901913dfbf7f1473375377b0a3bb7a00bbb6284bfb"
+    },
+    {
+      "name": "tex_miniMap_100000_4_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 2757747234531687686,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_4_1",
+      "bundleIndex": 225991,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\cjzxexp7kmwnf6i8kjugq.r",
+      "fileOffset": 0,
+      "fileSize": 792054,
+      "sliceSha256": "4803c29c864722dde585e50e574e74da5640887210e52e053093770643acb4ab",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_4_1.png",
+      "sha256": "3f7777b0ca5914eb83a13b5cc51e8d84dd010a432f204693ed4b2dda91d18939"
+    },
+    {
+      "name": "tex_miniMap_100000_4_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -2777150905432978923,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_4_2",
+      "bundleIndex": 225992,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\cjzxexp7kmwnf6i8kjugq.r",
+      "fileOffset": 792054,
+      "fileSize": 835407,
+      "sliceSha256": "63e5bfc1b745dd039a59d4b046111cf35fac95aa49effa02cb575377dd3e4d06",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_4_2.png",
+      "sha256": "987d8de58744e46d0497a562e0797597476039b796204fb64f5892e5297e95e4"
+    },
+    {
+      "name": "tex_miniMap_100000_4_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4937818553582812730,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_4_3",
+      "bundleIndex": 225993,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\cjzxexp7kmwnf6i8kjugq.r",
+      "fileOffset": 1627461,
+      "fileSize": 686574,
+      "sliceSha256": "43be31380bc239dd5edc0d02c378e2b1138b921cc6c49139872ccf666698a209",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_4_3.png",
+      "sha256": "30a9e1725d723a39524fd5661b2820add5a1b68b0d4a2328574e2cac742743dd"
+    },
+    {
+      "name": "tex_miniMap_100000_4_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -6754925139399616578,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_4_4",
+      "bundleIndex": 225994,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\cjzxexp7kmwnf6i8kjugq.r",
+      "fileOffset": 2314035,
+      "fileSize": 774276,
+      "sliceSha256": "89c7d1bbdcd8dc6bd3068b30b4c5a81580a453c2e34ce132ad361e0a5f2b57f5",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_4_4.png",
+      "sha256": "a9d2b0b5dd102ddd0336a495de1ca89bfa8160dd15a8592696ca3b8a40cc03eb"
+    },
+    {
+      "name": "tex_miniMap_100000_4_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -9098820495209892502,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_4_5",
+      "bundleIndex": 225995,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\cjzxexp7kmwnf6i8kjugq.r",
+      "fileOffset": 3088311,
+      "fileSize": 860361,
+      "sliceSha256": "e8efebba2c5d901e74e0162255ce0b862f2b7aa4edc2ffc9372e716ba3a68d3c",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_4_5.png",
+      "sha256": "b4ce97b5c8e5c17134739e452c758fdf60f8a97abf7fca7dec6c8585417b3baa"
+    },
+    {
+      "name": "tex_miniMap_100000_4_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 5379360813493705537,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_4_6",
+      "bundleIndex": 225996,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\cjzxexp7kmwnf6i8kjugq.r",
+      "fileOffset": 3948672,
+      "fileSize": 835429,
+      "sliceSha256": "d9798abb5885817345c31ad05fbb614ada5c19d56a43197eca34b6107edd7096",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_4_6.png",
+      "sha256": "d7962143b1a4f3d2aa5a57df28dc4b680bfa3830c2d3eb4d5ddc4cb4dba68294"
+    },
+    {
+      "name": "tex_miniMap_100000_4_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -8037356840410565296,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_4_7",
+      "bundleIndex": 225997,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\mf5g1maf1vrk0tvdmkl5w.r",
+      "fileOffset": 0,
+      "fileSize": 770417,
+      "sliceSha256": "d23f7aaec4a143f46fa9cb3baa0011d4b5dfa60284ece4ea2c2141246a751dea",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_4_7.png",
+      "sha256": "14fcde6dc84138ebc864e2a814663318adda4a24da4da062ebfe6dc3fdc6eea4"
+    },
+    {
+      "name": "tex_miniMap_100000_5_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 1524748038491951608,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_5_0",
+      "bundleIndex": 225998,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\mf5g1maf1vrk0tvdmkl5w.r",
+      "fileOffset": 770417,
+      "fileSize": 806031,
+      "sliceSha256": "3930528fbaeed98eed5bb65e459a2c2d10a1c330ecb46af385d0c32bd32e05b0",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_5_0.png",
+      "sha256": "ca1680073b4d3b13be704b5a6ad7af34f25cebd2b9a7c7d6686e5107caca2f34"
+    },
+    {
+      "name": "tex_miniMap_100000_5_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 2047939985598952610,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_5_1",
+      "bundleIndex": 225999,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\mf5g1maf1vrk0tvdmkl5w.r",
+      "fileOffset": 1576448,
+      "fileSize": 767051,
+      "sliceSha256": "dbd0d099a7ff55c91f17f37fb01388e7cb388f8eb0086c96b888679ead04d28a",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_5_1.png",
+      "sha256": "4a01cd66e9ba18f334525545810432cd961fc36b489bebf63c7898e9995dd2db"
+    },
+    {
+      "name": "tex_miniMap_100000_5_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 9023453168201081360,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_5_2",
+      "bundleIndex": 226000,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\mf5g1maf1vrk0tvdmkl5w.r",
+      "fileOffset": 2343499,
+      "fileSize": 745163,
+      "sliceSha256": "bbb8e594a003e1bfaefe2463097d4b53798b096930ac90c35da3d23cee7d0bd0",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_5_2.png",
+      "sha256": "643c420560fb0c66be1d5e64d9b86539bbc24a6ae0273df04ed3a020d737401c"
+    },
+    {
+      "name": "tex_miniMap_100000_5_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -6571362402547342999,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_5_3",
+      "bundleIndex": 226001,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\mf5g1maf1vrk0tvdmkl5w.r",
+      "fileOffset": 3088662,
+      "fileSize": 854469,
+      "sliceSha256": "2ca9acdcc5047096d4bb1d405685899f118e45c440475e32e479ad1edea51d2e",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_5_3.png",
+      "sha256": "ff0c430fab6d79e165a494f0f661927b32d72c3ce2fe76dd0d391b13df6f6fcb"
+    },
+    {
+      "name": "tex_miniMap_100000_5_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -2587931229845442152,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_5_4",
+      "bundleIndex": 226002,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\mf5g1maf1vrk0tvdmkl5w.r",
+      "fileOffset": 3943131,
+      "fileSize": 876925,
+      "sliceSha256": "cf153474e786157b9e3c1cfc0de9dd528cf88353aa56b3f0c190e295e6d01530",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_5_4.png",
+      "sha256": "f49da7d4f70551bb8185748825f752636a509eabebb3ecade1b9ff45f471064f"
+    },
+    {
+      "name": "tex_miniMap_100000_5_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 577422857948624181,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_5_5",
+      "bundleIndex": 226003,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\khxztayt45rmah4vcypeg.r",
+      "fileOffset": 0,
+      "fileSize": 822600,
+      "sliceSha256": "9075587a8d90b6d9c7c3d114c4f6c90697e26a33c01f7c2e21ce0f69ec35e1d9",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_5_5.png",
+      "sha256": "93c86883b80d0960bbb30b2775645ef5e4d150b88f72bf60fb1ed44063e4e5bb"
+    },
+    {
+      "name": "tex_miniMap_100000_5_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3600954743422382798,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_5_6",
+      "bundleIndex": 226004,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\khxztayt45rmah4vcypeg.r",
+      "fileOffset": 822600,
+      "fileSize": 855432,
+      "sliceSha256": "0595a8572cb6c8a75731a7196568616b47fc5766d05b254972d3b9601de13aad",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_5_6.png",
+      "sha256": "ae3721e2267892bebb6a6aff0c043ea0dbe247570675cc59f499039d9e5dd9fa"
+    },
+    {
+      "name": "tex_miniMap_100000_5_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 5331266948195421165,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_5_7",
+      "bundleIndex": 226005,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\khxztayt45rmah4vcypeg.r",
+      "fileOffset": 1678032,
+      "fileSize": 797487,
+      "sliceSha256": "98cd123e136493dad9097db4f0648e36c371a3686c9bafce92657abe79465912",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_5_7.png",
+      "sha256": "3c8799138e19aaeb11fcc953e0f88fba1ca325a8ae0f3b53c9d65f6241533ef3"
+    },
+    {
+      "name": "tex_miniMap_100000_6_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -6920833801356994592,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_6_0",
+      "bundleIndex": 226006,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\khxztayt45rmah4vcypeg.r",
+      "fileOffset": 2475519,
+      "fileSize": 801441,
+      "sliceSha256": "38fa63302e0212c16a70ea3b1d0b1c1ce2b676e643cf6edf32e7e78877ae7280",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_6_0.png",
+      "sha256": "b0008ee6b1bf749251638c4dc7cebed4cd966876a8cecc46aab4ecd6641b9726"
+    },
+    {
+      "name": "tex_miniMap_100000_6_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4863551297152321335,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_6_1",
+      "bundleIndex": 226007,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\khxztayt45rmah4vcypeg.r",
+      "fileOffset": 3276960,
+      "fileSize": 803970,
+      "sliceSha256": "b650b4e39eab095438a90dff9bb40f6e44f5a30ab62c99386c5c746f98e304ef",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_6_1.png",
+      "sha256": "4307b552f15721b9ac2d12caad11f51375248e9382f59272562484a396888e4b"
+    },
+    {
+      "name": "tex_miniMap_100000_6_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -692844163939760879,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_6_2",
+      "bundleIndex": 226008,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\khxztayt45rmah4vcypeg.r",
+      "fileOffset": 4080930,
+      "fileSize": 826461,
+      "sliceSha256": "b2a80fe8aa8fe89d017bc819a840b36d5cda9fb07afe4526c459d87214932733",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_6_2.png",
+      "sha256": "b2bedd79a7184d1e2d8b0a48e65b4491215e30a6ea9f907e0aaafbe9ded3e702"
+    },
+    {
+      "name": "tex_miniMap_100000_6_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4270926630992508529,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_6_3",
+      "bundleIndex": 226009,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\crhcu7suq8ut7t9sybm0ca.r",
+      "fileOffset": 0,
+      "fileSize": 833347,
+      "sliceSha256": "2f8e344ec37d5638c3cb38b3a2457fea1e12884721613d615b400c90e1df514c",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_6_3.png",
+      "sha256": "1ed232eabcadfe55f15f9900d4120c6f0be784c6ceffe92a19141cb9de1d6558"
+    },
+    {
+      "name": "tex_miniMap_100000_6_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -689661047873056209,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_6_4",
+      "bundleIndex": 226010,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\crhcu7suq8ut7t9sybm0ca.r",
+      "fileOffset": 833347,
+      "fileSize": 701708,
+      "sliceSha256": "c58c8fb3c2aa23b5c13f4c076bf537209652d73894f2974c37a9c77efea2c657",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_6_4.png",
+      "sha256": "c95c01c05b2b947a39612e02face45f657174a4c563f23013ba0f68dbcb1364a"
+    },
+    {
+      "name": "tex_miniMap_100000_6_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 900691856746406894,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_6_5",
+      "bundleIndex": 226011,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\crhcu7suq8ut7t9sybm0ca.r",
+      "fileOffset": 1535055,
+      "fileSize": 833026,
+      "sliceSha256": "b02f207a904be23fb7b84bff80427847edb3382ffe3956f236b3ed65132c2478",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_6_5.png",
+      "sha256": "520f79b800d830ef58f90d432db6da4d379dd506c0989c91b9589c4b9b2bc3ee"
+    },
+    {
+      "name": "tex_miniMap_100000_6_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -8798797948245507596,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_6_6",
+      "bundleIndex": 226012,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\crhcu7suq8ut7t9sybm0ca.r",
+      "fileOffset": 2368081,
+      "fileSize": 775134,
+      "sliceSha256": "6ef0f1ad71a4cd05365188d0c9285c3ea620d34d54e804e8f714f7104828bada",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_6_6.png",
+      "sha256": "f6fd59eee9a7a02048dd3e9640f5f1266701f8d72093a29716f3a3af1ac3ae2f"
+    },
+    {
+      "name": "tex_miniMap_100000_6_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -6084696896759875019,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_6_7",
+      "bundleIndex": 226013,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\crhcu7suq8ut7t9sybm0ca.r",
+      "fileOffset": 3143215,
+      "fileSize": 696709,
+      "sliceSha256": "966e0558a91c29e34c4cdccb466ba2ed1f2229d52ca343e808b956a858f0609d",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_6_7.png",
+      "sha256": "add8a2571aa352eb51c4f3c3cbc12d3a10fbe64fef13b577f1fd8e60bf99db11"
+    },
+    {
+      "name": "tex_miniMap_100000_7_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4755304675426835766,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_7_0",
+      "bundleIndex": 226014,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\crhcu7suq8ut7t9sybm0ca.r",
+      "fileOffset": 3839924,
+      "fileSize": 699491,
+      "sliceSha256": "3c0edf4094a1f34fe1ca81a30c416a5e76a1c91695076f066a88aeee0f3de80e",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_7_0.png",
+      "sha256": "7b59ea40608bea7d0cbfcc065147804c007b448840a37c4151e59aab1a6aaec2"
+    },
+    {
+      "name": "tex_miniMap_100000_7_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -2311051209224889726,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_7_1",
+      "bundleIndex": 226015,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\crhcu7suq8ut7t9sybm0ca.r",
+      "fileOffset": 4539415,
+      "fileSize": 579401,
+      "sliceSha256": "492fb0ec93d20a92d400afb186104bb5c3a0e1217b328af7a928803bbdc855fa",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_7_1.png",
+      "sha256": "62afa9745b391bc37c52fd5cd2b791ca52b81ae71e0e303719bb2d69f8d2762b"
+    },
+    {
+      "name": "tex_miniMap_100000_7_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 6538468594168706673,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_7_2",
+      "bundleIndex": 226016,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\rj6blbj5sra3w23ufobxoq.r",
+      "fileOffset": 0,
+      "fileSize": 705210,
+      "sliceSha256": "f0006bef63df1bd9932b4f67ce7243ed40dca4c4e819b4ca21659f20c10f4eac",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_7_2.png",
+      "sha256": "3ba368224fac4d8af4bf686a6110212f17bac87ddba60ad55b4091af945f280f"
+    },
+    {
+      "name": "tex_miniMap_100000_7_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 7351024564458257065,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_7_3",
+      "bundleIndex": 226017,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\rj6blbj5sra3w23ufobxoq.r",
+      "fileOffset": 705210,
+      "fileSize": 793635,
+      "sliceSha256": "30dc7025de841ffafbc1a6e43a07a6325b566cf03401435950033fe1450042c2",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_7_3.png",
+      "sha256": "cc438011ce12dc1eb7fbc1171fd076209497e9a85290983615724a9f36c3edba"
+    },
+    {
+      "name": "tex_miniMap_100000_7_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4080245622741807459,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_7_4",
+      "bundleIndex": 226018,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\rj6blbj5sra3w23ufobxoq.r",
+      "fileOffset": 1498845,
+      "fileSize": 712812,
+      "sliceSha256": "0ef37af26585d1db29c9c03fd7326f2875b76320463adf2bfcf0ef6571b696e5",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_7_4.png",
+      "sha256": "bd4be92c464ff31f93ab954384fa1833d2b564fc50eebf20499cad53e49e6d48"
+    },
+    {
+      "name": "tex_miniMap_100000_7_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 863273751833583753,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_7_5",
+      "bundleIndex": 226019,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\rj6blbj5sra3w23ufobxoq.r",
+      "fileOffset": 2211657,
+      "fileSize": 673033,
+      "sliceSha256": "4e23988d4b84619cd79fbe5242f5d3f6144ec70d91930cf9024ab81dbca49b44",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_7_5.png",
+      "sha256": "17e7042b9abd60775994467a870fe2c08e82072586b0fba74cbfc161799dafc6"
+    },
+    {
+      "name": "tex_miniMap_100000_7_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -1806490638609278663,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_7_6",
+      "bundleIndex": 226020,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\rj6blbj5sra3w23ufobxoq.r",
+      "fileOffset": 2884690,
+      "fileSize": 563302,
+      "sliceSha256": "32cf3bb2f4cf4034f39e5510b030c7622bbd6f557bf63f5d3858cc4884d98e52",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_7_6.png",
+      "sha256": "019386199d2f2133118752c195ffdbb0f31db7285a64e04bace00b809c0a31d4"
+    },
+    {
+      "name": "tex_miniMap_100000_7_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 8513531400643250441,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_100000_tex_minimap_100000_7_7",
+      "bundleIndex": 226021,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\rj6blbj5sra3w23ufobxoq.r",
+      "fileOffset": 3447992,
+      "fileSize": 520932,
+      "sliceSha256": "2865338c18826844821e98ac40cde6f063423469609c895a0ff31b96b29f467d",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000_7_7.png",
+      "sha256": "651a7fd8198d4e9344e2499ace285cc70961a151acafabcd426761bac0d9db1a"
+    },
+    {
+      "name": "tex_miniMap_101000_0_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3904389810650293371,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_0_0",
+      "bundleIndex": 226022,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\rj6blbj5sra3w23ufobxoq.r",
+      "fileOffset": 3968924,
+      "fileSize": 196747,
+      "sliceSha256": "7b43ba21bc7fb8a546fe51f51cec4f09c0d8082813fd7a011ee22f14a52d282d",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_0_0.png",
+      "sha256": "2e337348fe3d3012215d541f9f375e1ac800c69fb557f2e04c50b3def6d8ff2f"
+    },
+    {
+      "name": "tex_miniMap_101000_0_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -947859013712914302,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_0_1",
+      "bundleIndex": 226023,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\rj6blbj5sra3w23ufobxoq.r",
+      "fileOffset": 4165671,
+      "fileSize": 660214,
+      "sliceSha256": "84970aed51a7fa8709918990cae03461dd17de30eb0e2ad1fe17bd76cf013b0b",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_0_1.png",
+      "sha256": "87d418c68c8d9ad6b3043debc5914b40b8cc2a03fd98dde6ed76c10a504240c3"
+    },
+    {
+      "name": "tex_miniMap_101000_0_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3292231327174971704,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_0_2",
+      "bundleIndex": 226024,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\poxsictxaersvcumyng2q.r",
+      "fileOffset": 0,
+      "fileSize": 703348,
+      "sliceSha256": "481de38199f10dbf78ca96fe337423a6c87946eb228a8d50a7f0d685e7f3cafc",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_0_2.png",
+      "sha256": "865f972b1d957f8324a9f91410a48ccb94c7e8ff148f6c3ba84fcaadddc73819"
+    },
+    {
+      "name": "tex_miniMap_101000_0_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4647794294755113339,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_0_3",
+      "bundleIndex": 226025,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\poxsictxaersvcumyng2q.r",
+      "fileOffset": 703348,
+      "fileSize": 734321,
+      "sliceSha256": "57b38c3d78c453e9706bee3fe65930ad77163cfd808adc8c30cc4bd5370e57b9",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_0_3.png",
+      "sha256": "f8d29ce3a6b9162531e3ad8d497b84f46d7a23ef0d3085c26d486faf097c8630"
+    },
+    {
+      "name": "tex_miniMap_101000_0_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 8275896956389681398,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_0_4",
+      "bundleIndex": 226026,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\poxsictxaersvcumyng2q.r",
+      "fileOffset": 1437669,
+      "fileSize": 744224,
+      "sliceSha256": "8605ded86c5614b95283e76c8da6f4751f6e85bb841c9f5e971817e481a84e82",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_0_4.png",
+      "sha256": "4fb6d0c6676b229c597ad5e78f00891b108fbeb2ae3348b342ed6a5feb3e551c"
+    },
+    {
+      "name": "tex_miniMap_101000_0_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4481818069553881553,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_0_5",
+      "bundleIndex": 226027,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\poxsictxaersvcumyng2q.r",
+      "fileOffset": 2181893,
+      "fileSize": 776940,
+      "sliceSha256": "86d647db8fef57cf43be5d03850fb7935ce2ef9c5cf37d0b059639d05d187958",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_0_5.png",
+      "sha256": "eaff982757efacfce306cc34cd9bb140cee2036ed30f6bc39fad2146d2f38c6c"
+    },
+    {
+      "name": "tex_miniMap_101000_0_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 5684731280809428445,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_0_6",
+      "bundleIndex": 226028,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\poxsictxaersvcumyng2q.r",
+      "fileOffset": 2958833,
+      "fileSize": 541018,
+      "sliceSha256": "b07911ee29133c1d120cdbb6d2ee6d973a56c11e06a34a4f8c543b2cc1cc1a7e",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_0_6.png",
+      "sha256": "be8c11c4db2f9f62426dc5aa7f188e63f810f9f1b15833614a1ce23c43be2754"
+    },
+    {
+      "name": "tex_miniMap_101000_0_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 2421393085795581035,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_0_7",
+      "bundleIndex": 226029,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\poxsictxaersvcumyng2q.r",
+      "fileOffset": 3499851,
+      "fileSize": 411255,
+      "sliceSha256": "00f2a1e258d84f9bcb8c063096695bc67d61bed4c75bbc1c51d05cca3a997fbd",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_0_7.png",
+      "sha256": "d2e079be72c0f667b7a6f3ebe97baba97168b0655531b9cce1f0ca965079c77d"
+    },
+    {
+      "name": "tex_miniMap_101000_1_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -7178291573966178523,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_1_0",
+      "bundleIndex": 226030,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\poxsictxaersvcumyng2q.r",
+      "fileOffset": 3911106,
+      "fileSize": 757523,
+      "sliceSha256": "c9af7dcece07ecb2391c7e5f0941a4d18d37adda194e50a9510336d7e77a7c29",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_1_0.png",
+      "sha256": "a11cf3301e1c659e4ffa6df7ac7fdd13826824cc2e54fd284ed278f7204cd7f9"
+    },
+    {
+      "name": "tex_miniMap_101000_1_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -836664361287644328,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_1_1",
+      "bundleIndex": 226031,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\upcuzdzccpvcti5tzacxa.r",
+      "fileOffset": 0,
+      "fileSize": 840864,
+      "sliceSha256": "7a09de89a08a55599875f4a03fd03419eb2bc960f3d862017bd1638e868850f7",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_1_1.png",
+      "sha256": "f4b3ea161a1e730a7a4f208613efa3c2581dd9dd22736a83d0f5a58c07da514b"
+    },
+    {
+      "name": "tex_miniMap_101000_1_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -5004968165829392876,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_1_2",
+      "bundleIndex": 226032,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\upcuzdzccpvcti5tzacxa.r",
+      "fileOffset": 840864,
+      "fileSize": 837766,
+      "sliceSha256": "1cca058e37b808fcf8583edbe4ab1354671af413b877d33063dcdbd0e16426f1",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_1_2.png",
+      "sha256": "2385e58a34381ab317a9b6679cd9224e8071972ed32f9f2d5157e69c7a4c502d"
+    },
+    {
+      "name": "tex_miniMap_101000_1_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 113962266200199914,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_1_3",
+      "bundleIndex": 226033,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\upcuzdzccpvcti5tzacxa.r",
+      "fileOffset": 1678630,
+      "fileSize": 734903,
+      "sliceSha256": "203f4f175cc1d30d5c8f60130bed8e9a2b3d657833625db0d5f8fae1bea0ff6e",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_1_3.png",
+      "sha256": "b2fd78b02fa63c9f40f172ea7c8e8f0165eb1dd4cb4d89bc72deb6b8cbb8dc16"
+    },
+    {
+      "name": "tex_miniMap_101000_1_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 1157507035628317799,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_1_4",
+      "bundleIndex": 226034,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\upcuzdzccpvcti5tzacxa.r",
+      "fileOffset": 2413533,
+      "fileSize": 874971,
+      "sliceSha256": "920a522e305fe51db8de526ce65423709b6e4cd530ba36094ce9fee666a36acb",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_1_4.png",
+      "sha256": "17d93b7483223a423bad9488c7d1ad381ced8c7ddd2fd9933c3a3a85fc458c1c"
+    },
+    {
+      "name": "tex_miniMap_101000_1_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -1518107648844617424,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_1_5",
+      "bundleIndex": 226035,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\upcuzdzccpvcti5tzacxa.r",
+      "fileOffset": 3288504,
+      "fileSize": 678903,
+      "sliceSha256": "cfc874e6bd1520b2c11f41f696915d4fdf0c253a95d4eaf002458ba2a7d8a9fa",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_1_5.png",
+      "sha256": "ed54a0250872d14dac9e6f3aec2d71d320d89f051f41b1f8fbd04d67f2939cce"
+    },
+    {
+      "name": "tex_miniMap_101000_1_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -8303141426516573160,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_1_6",
+      "bundleIndex": 226036,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\upcuzdzccpvcti5tzacxa.r",
+      "fileOffset": 3967407,
+      "fileSize": 797988,
+      "sliceSha256": "80ef90e19a368c15ef5588fd728d2340a6dda0999fa827daab2123d75876b85d",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_1_6.png",
+      "sha256": "deb36329dfec6226db1462d04421a6f788a31106dd0666254c6d4cdb72388c18"
+    },
+    {
+      "name": "tex_miniMap_101000_1_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 2578781254115163781,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_1_7",
+      "bundleIndex": 226037,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\21o3k3pvs7g3f3joupveia.r",
+      "fileOffset": 0,
+      "fileSize": 783264,
+      "sliceSha256": "dcd505d3516d668e51a7da95a99141992a808192cf23f6e56875dcf399c7644b",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_1_7.png",
+      "sha256": "a96c3033d8a4c42d945cbbac46ec7f43091ecff84dedb81537a89f67239d1800"
+    },
+    {
+      "name": "tex_miniMap_101000_2_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 617570693425779965,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_2_0",
+      "bundleIndex": 226038,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\21o3k3pvs7g3f3joupveia.r",
+      "fileOffset": 783264,
+      "fileSize": 658645,
+      "sliceSha256": "ffe3143490c94b029870cbd7d9dca0834bba5178e7296ca558a976ef5626e9cc",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_2_0.png",
+      "sha256": "39a7c6fe359b20f3eeaaa1192b4d4de39a0bf0d534d8b3ed621588cf3f65b8d5"
+    },
+    {
+      "name": "tex_miniMap_101000_2_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -9093907540249579675,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_2_1",
+      "bundleIndex": 226039,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\21o3k3pvs7g3f3joupveia.r",
+      "fileOffset": 1441909,
+      "fileSize": 882916,
+      "sliceSha256": "2dbf6845b7e7bff168b452d3bf608241bcea0cfdba89059e6a08546be2903757",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_2_1.png",
+      "sha256": "3e4937f35c4f1890ac1390e0b824c7828ff74624fe96ad9128ebcd26d36cee21"
+    },
+    {
+      "name": "tex_miniMap_101000_2_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 3852944511042018023,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_2_2",
+      "bundleIndex": 226040,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\21o3k3pvs7g3f3joupveia.r",
+      "fileOffset": 2324825,
+      "fileSize": 942235,
+      "sliceSha256": "8b9c3784cdc5a3213d642a8a7c3d44c70ecc79d3960b20e0ac41ab1eebbe9677",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_2_2.png",
+      "sha256": "5b3f8db5219adfa8318b004732de8ed70e6d11ca12fa08624bc3ec901e411828"
+    },
+    {
+      "name": "tex_miniMap_101000_2_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 1598350388636306781,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_2_3",
+      "bundleIndex": 226041,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\21o3k3pvs7g3f3joupveia.r",
+      "fileOffset": 3267060,
+      "fileSize": 849674,
+      "sliceSha256": "925e1db7cdef9b44b2645fdb1ad4fc7ccea892a5e2cc244660eff48338ad2b47",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_2_3.png",
+      "sha256": "ef449e02d8de67f02efc4f59d4fc77772802c9e0f2a1aa708cbd58b3a9ecc801"
+    },
+    {
+      "name": "tex_miniMap_101000_2_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 5263329595844295229,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_2_4",
+      "bundleIndex": 226042,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\21o3k3pvs7g3f3joupveia.r",
+      "fileOffset": 4116734,
+      "fileSize": 947949,
+      "sliceSha256": "ee4ffd15ea85fe3d0f8fdcad023313377b09f562572f93a2e1c5d4a463809b4d",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_2_4.png",
+      "sha256": "25b997b982e6f67b747dfe8c8e28049f4162a537fe192f674c8a3982594bfaaf"
+    },
+    {
+      "name": "tex_miniMap_101000_2_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 3380389500289380345,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_2_5",
+      "bundleIndex": 226043,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\kzs9tzhykfjqahebmwh6ng.r",
+      "fileOffset": 0,
+      "fileSize": 915122,
+      "sliceSha256": "949aa812c0bacc9df3c619c5f77015077a876d86428ce8aa1c015e504500c721",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_2_5.png",
+      "sha256": "51943951287f5eef890f2ac9fa160af2b9c4d5e2673e719e1e1c9742b3ff1345"
+    },
+    {
+      "name": "tex_miniMap_101000_2_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 7864168148030692607,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_2_6",
+      "bundleIndex": 226044,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\kzs9tzhykfjqahebmwh6ng.r",
+      "fileOffset": 915122,
+      "fileSize": 858219,
+      "sliceSha256": "da569842926c1d72168782531356340e3e3673ee4a5472d115959c124f9532b7",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_2_6.png",
+      "sha256": "1d7ba759fc7a6ee921b3d2ceed70e0983fae27f11b7840a7b31f567204982611"
+    },
+    {
+      "name": "tex_miniMap_101000_2_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4811552005121518176,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_2_7",
+      "bundleIndex": 226045,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\kzs9tzhykfjqahebmwh6ng.r",
+      "fileOffset": 1773341,
+      "fileSize": 847788,
+      "sliceSha256": "8041b2e2947280656fb80abc65ef25688fd88237ed2ab8236ca36e1162e1dd54",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_2_7.png",
+      "sha256": "8afff03deca5142293d1a411e1a3c4bd317e8ec3978dbc8aab7bf20cf9bc3383"
+    },
+    {
+      "name": "tex_miniMap_101000_3_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 5356033249792858684,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_3_0",
+      "bundleIndex": 226046,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\kzs9tzhykfjqahebmwh6ng.r",
+      "fileOffset": 2621129,
+      "fileSize": 834851,
+      "sliceSha256": "8908a5145661de3a4895e8df6d6798717643428d934aa804d6bd1a41a4c0d8d8",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_3_0.png",
+      "sha256": "05d334b7ffa07cc4f91438adf80ba462a30fa2965a1bf336ecf37ab79e9fd4b6"
+    },
+    {
+      "name": "tex_miniMap_101000_3_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3073152356423931229,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_3_1",
+      "bundleIndex": 226047,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\kzs9tzhykfjqahebmwh6ng.r",
+      "fileOffset": 3455980,
+      "fileSize": 859969,
+      "sliceSha256": "63868c3c2a518b8f56d933c51a7a39233e62e57625922d9c2d316e880a16f350",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_3_1.png",
+      "sha256": "92ac9db855550285f105cd7ca39dca11c3d48b248a0a2ef7f8a78f7a2682ad6d"
+    },
+    {
+      "name": "tex_miniMap_101000_3_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -6241330140749450796,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_3_2",
+      "bundleIndex": 226048,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\bkld4iyqgpfvywhxh2mug.r",
+      "fileOffset": 0,
+      "fileSize": 947379,
+      "sliceSha256": "5dc7fef31cb1993c05d357e95d6ead62f499861af22863edd496d57589172fd7",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_3_2.png",
+      "sha256": "1256c7bfd77046422085437932d2348e77b17aa8de88c234cc767930c211921f"
+    },
+    {
+      "name": "tex_miniMap_101000_3_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4844760489273278249,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_3_3",
+      "bundleIndex": 226049,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\bkld4iyqgpfvywhxh2mug.r",
+      "fileOffset": 947379,
+      "fileSize": 937732,
+      "sliceSha256": "f6a4516212b5e045e835bde2a499937cf6539487aafe53afd8c895cd909e1258",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_3_3.png",
+      "sha256": "94ff636d6c5f8f184f9bd1130f6bd6c069c6e2f349b095d5babbaa161980716d"
+    },
+    {
+      "name": "tex_miniMap_101000_3_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4138603704551542437,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_3_4",
+      "bundleIndex": 226050,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\bkld4iyqgpfvywhxh2mug.r",
+      "fileOffset": 1885111,
+      "fileSize": 906082,
+      "sliceSha256": "f8aabf561695192376cbd27882c77ab2500cf6134fe7c9bcee9ce566a500109c",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_3_4.png",
+      "sha256": "c4a2b96ab653895925aa01b878a03a0503a75c4fc60c6b0d4c08b7f392ab9b97"
+    },
+    {
+      "name": "tex_miniMap_101000_3_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3855330952297192992,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_3_5",
+      "bundleIndex": 226051,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\bkld4iyqgpfvywhxh2mug.r",
+      "fileOffset": 2791193,
+      "fileSize": 536829,
+      "sliceSha256": "1819c466719e2f4e07f71c23b6d5fcbab86137c1f4fd477bd73389ecf7c6735b",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_3_5.png",
+      "sha256": "73c8194986cb6480287e123a4c52e3513f92aa12ef9b4457ddf416902aafe6e0"
+    },
+    {
+      "name": "tex_miniMap_101000_3_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -7046481802004828120,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_3_6",
+      "bundleIndex": 226052,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\bkld4iyqgpfvywhxh2mug.r",
+      "fileOffset": 3328022,
+      "fileSize": 482991,
+      "sliceSha256": "8be340ab317a23b799e568102b3ef5be62e32d97b39471f93208afafd920770a",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_3_6.png",
+      "sha256": "fbe4942e30c867ca08218b3f96141b085130f8176a6db7aff39b925d039906ac"
+    },
+    {
+      "name": "tex_miniMap_101000_3_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 2030750545518800267,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_3_7",
+      "bundleIndex": 226053,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\bkld4iyqgpfvywhxh2mug.r",
+      "fileOffset": 3811013,
+      "fileSize": 825267,
+      "sliceSha256": "9c54c187603816185d9fc5446a11070f7353aa806e0eaaba390b7d9e64ac93ec",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_3_7.png",
+      "sha256": "ad1f69d9326f46ea4446f3bf251269ef9b51fa5b1a8005c7177d5bbf33d7a983"
+    },
+    {
+      "name": "tex_miniMap_101000_4_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4243155677361730519,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_4_0",
+      "bundleIndex": 226054,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\pfeht0xip2g9cjbbwhmta.r",
+      "fileOffset": 0,
+      "fileSize": 881293,
+      "sliceSha256": "34345bec2768bcc286c52468f1984fc0704551c7bc7c4db055d04670aba3ce6d",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_4_0.png",
+      "sha256": "4ead094fb2ef417191493d28fb7d6e9cc2c58c567f13eb4e1627022bc959b02a"
+    },
+    {
+      "name": "tex_miniMap_101000_4_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 2402921144552165880,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_4_1",
+      "bundleIndex": 226055,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\pfeht0xip2g9cjbbwhmta.r",
+      "fileOffset": 881293,
+      "fileSize": 918931,
+      "sliceSha256": "ec9d6f681ada01be30980a6fe5e5aa3a4f03dcfbefb5c3ab71fb8af8716bb5bc",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_4_1.png",
+      "sha256": "7d4add76fbf60d47b1ad5e2e06458abe9be5c49eee87ab5595fa6b1c83497346"
+    },
+    {
+      "name": "tex_miniMap_101000_4_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -502330914062207198,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_4_2",
+      "bundleIndex": 226056,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\pfeht0xip2g9cjbbwhmta.r",
+      "fileOffset": 1800224,
+      "fileSize": 927342,
+      "sliceSha256": "667a58950019ab317f091b3fb6627479694157a20fe0dac4761f7c777e118b8c",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_4_2.png",
+      "sha256": "81a05e8e5305e84b3e029755ea39a1442a3b98699f748aea68b456465917ef86"
+    },
+    {
+      "name": "tex_miniMap_101000_4_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 8419186466029220906,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_4_3",
+      "bundleIndex": 226057,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\pfeht0xip2g9cjbbwhmta.r",
+      "fileOffset": 2727566,
+      "fileSize": 931304,
+      "sliceSha256": "b74c24b7182ce3e554c49bc979331bcd3a12377da17a93ed6ed5ee078a3aa05f",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_4_3.png",
+      "sha256": "0c218e7d2c35dff4b25d703059a8c3c7c6ac804411213efbbdf58446b486d23d"
+    },
+    {
+      "name": "tex_miniMap_101000_4_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 6370523040307284226,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_4_4",
+      "bundleIndex": 226058,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\pfeht0xip2g9cjbbwhmta.r",
+      "fileOffset": 3658870,
+      "fileSize": 916070,
+      "sliceSha256": "72b40ff73342faa50c08f066f0092e6ac3b54f7de37f1d09ade431663f46f35d",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_4_4.png",
+      "sha256": "8edc1c428108754fdca049bf1999e03fb95ec157ef9da45ce3f1c3a20beae9eb"
+    },
+    {
+      "name": "tex_miniMap_101000_4_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 598028068863637945,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_4_5",
+      "bundleIndex": 226059,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\pfeht0xip2g9cjbbwhmta.r",
+      "fileOffset": 4574940,
+      "fileSize": 628614,
+      "sliceSha256": "58c47b741ca74958d535d2da0086cd8b31a725d544f1624b09910e6f43ed8233",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_4_5.png",
+      "sha256": "1cda3d728723b22d1298a314b605befed42875277d401618e1a5fc64cd39d277"
+    },
+    {
+      "name": "tex_miniMap_101000_4_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -9179338836537210364,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_4_6",
+      "bundleIndex": 226060,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\fbjmkbomufgstlyynfythg.r",
+      "fileOffset": 0,
+      "fileSize": 519608,
+      "sliceSha256": "132745331d57939f2fc021bc66b0917c043dc0216a6deb235c617db9ecef4878",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_4_6.png",
+      "sha256": "fb2d9d0ee71d504c7d302227c34b15b85b6766d733a2a9f99a54caf5c475cab1"
+    },
+    {
+      "name": "tex_miniMap_101000_4_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -8384186552745317242,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_4_7",
+      "bundleIndex": 226061,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\fbjmkbomufgstlyynfythg.r",
+      "fileOffset": 519608,
+      "fileSize": 745644,
+      "sliceSha256": "85dcb38bcc0b86dce4db6ece156f8061cd2e4d23ed0969d3fc42a5d2e7e5f138",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_4_7.png",
+      "sha256": "4f2784f8adab2390b975d1709394cbe32a88971d49de67bbd29eb18a37ac688c"
+    },
+    {
+      "name": "tex_miniMap_101000_5_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -8396461149893953864,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_5_0",
+      "bundleIndex": 226062,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\fbjmkbomufgstlyynfythg.r",
+      "fileOffset": 1265252,
+      "fileSize": 885228,
+      "sliceSha256": "61132ad38be730931a556144e3cc0cf098b82883ee5275b35a5f014502a8e07a",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_5_0.png",
+      "sha256": "97e2d7f4b66572bd40fe2c96817a03b388462f5a1e694d8ec5e7efe9125864c8"
+    },
+    {
+      "name": "tex_miniMap_101000_5_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 8071780102232277912,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_5_1",
+      "bundleIndex": 226063,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\fbjmkbomufgstlyynfythg.r",
+      "fileOffset": 2150480,
+      "fileSize": 890031,
+      "sliceSha256": "b479e2f799d1e7f8358f5cd87f564ad36b1b1345d9819e2f18e86b836afd1506",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_5_1.png",
+      "sha256": "2f781e919f07b2e3d95b664739ce3d841e98a6a1dd71c222691b11c6aef126cd"
+    },
+    {
+      "name": "tex_miniMap_101000_5_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4366695731033182716,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_5_2",
+      "bundleIndex": 226064,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\fbjmkbomufgstlyynfythg.r",
+      "fileOffset": 3040511,
+      "fileSize": 893729,
+      "sliceSha256": "5fb997d39edb9109de81cbd2bd1dace70bb6b3ff4a1414035fba3e0d7a854c07",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_5_2.png",
+      "sha256": "aa946d8046dba496d5d0acba301b65b8246372ad9316fe23b0a028ca491f993d"
+    },
+    {
+      "name": "tex_miniMap_101000_5_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 1770391358966856162,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_5_3",
+      "bundleIndex": 226065,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\fbjmkbomufgstlyynfythg.r",
+      "fileOffset": 3934240,
+      "fileSize": 837120,
+      "sliceSha256": "29e3ec8af66c6dde9543728b33c6a5bac89cc0d981405f4378f387b88daf5ff3",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_5_3.png",
+      "sha256": "967516109c23e017edb688079a79b4186455e8a1660654856b1b11b3d2cd6bdc"
+    },
+    {
+      "name": "tex_miniMap_101000_5_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 3283005385861796303,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_5_4",
+      "bundleIndex": 226066,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\sngozllkyrobggnqbvyw.r",
+      "fileOffset": 0,
+      "fileSize": 897382,
+      "sliceSha256": "f0b5a12fe283e62c4553ac09506dc4a6c03237457bf993b4cd3aa297f544a4ad",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_5_4.png",
+      "sha256": "0718aeb44e132c2d05fd6d2f3cacc9715ac470552e999729be352d8f5be11c17"
+    },
+    {
+      "name": "tex_miniMap_101000_5_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 3360392953116443106,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_5_5",
+      "bundleIndex": 226067,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\sngozllkyrobggnqbvyw.r",
+      "fileOffset": 897382,
+      "fileSize": 861381,
+      "sliceSha256": "aeea15444f5dca12a67d2f62c2b85e6930af77f491418a7c7ba08eab35f40dac",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_5_5.png",
+      "sha256": "431fbdeaf651e4329352776e52121bfa6e653e8623483d87b4c72e7e0ac7df72"
+    },
+    {
+      "name": "tex_miniMap_101000_5_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -7241822570923585793,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_5_6",
+      "bundleIndex": 226068,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\sngozllkyrobggnqbvyw.r",
+      "fileOffset": 1758763,
+      "fileSize": 801395,
+      "sliceSha256": "d0396f8538c08676af0e76ad40b5c6a86c56bd41ee44fd0a93a0cd69cc16ffaa",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_5_6.png",
+      "sha256": "53b51049e9a441c1c394249ffc9729684d6f937d17841829236e3eb4f0fe1545"
+    },
+    {
+      "name": "tex_miniMap_101000_5_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -5341286501209012728,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_5_7",
+      "bundleIndex": 226069,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\sngozllkyrobggnqbvyw.r",
+      "fileOffset": 2560158,
+      "fileSize": 776474,
+      "sliceSha256": "a0b39282cfe66141c7ca1e9fd72f12872d912ff969f165678c5e837f458917b6",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_5_7.png",
+      "sha256": "fd7d56b6a09f344a6edba4433fcc2a43facdaf225ba9df5aab199b86dbba55ed"
+    },
+    {
+      "name": "tex_miniMap_101000_6_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4366138528272472062,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_6_0",
+      "bundleIndex": 226070,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\sngozllkyrobggnqbvyw.r",
+      "fileOffset": 3336632,
+      "fileSize": 877767,
+      "sliceSha256": "20c951545f1567d2547f79e45ce8b2b7ad350404e1fa63603d1d1d5909216496",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_6_0.png",
+      "sha256": "2954fe430fbd882d285693e0bc2327eab12a7c3bf1ff3f633d083a175282f476"
+    },
+    {
+      "name": "tex_miniMap_101000_6_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4054184069814209303,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_6_1",
+      "bundleIndex": 226071,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\sngozllkyrobggnqbvyw.r",
+      "fileOffset": 4214399,
+      "fileSize": 884244,
+      "sliceSha256": "5b06982b6fcfe72a858de1595c87cf1c0e73da0d2df0d2e0caec7989f72e36a5",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_6_1.png",
+      "sha256": "1ed4e1d4463be53dcf9759d1f09025703b530d7ff9dc23e074f28adea90098ea"
+    },
+    {
+      "name": "tex_miniMap_101000_6_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -684762105108287749,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_6_2",
+      "bundleIndex": 226072,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\twozpm2fycwlngacvd4a0w.r",
+      "fileOffset": 0,
+      "fileSize": 793551,
+      "sliceSha256": "4c7d9e679c4408f9a58ef8738d61ce329b3adc41c00d94b39683b3cd1b6ce4e5",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_6_2.png",
+      "sha256": "2485603d8b61cdba11bdb3399143a1d53248149d30ee1da11d8d189363dd8adc"
+    },
+    {
+      "name": "tex_miniMap_101000_6_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3838161460442774809,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_6_3",
+      "bundleIndex": 226073,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\twozpm2fycwlngacvd4a0w.r",
+      "fileOffset": 793551,
+      "fileSize": 752659,
+      "sliceSha256": "81715352ab76cf69d2a8eb8778cca92380bfccc22bbd05a907c94a255d955989",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_6_3.png",
+      "sha256": "1ba32b9b96681d3166627802b18e717246f6a2230c3b6fb339d9b876f75146ac"
+    },
+    {
+      "name": "tex_miniMap_101000_6_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4855409040075481870,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_6_4",
+      "bundleIndex": 226074,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\twozpm2fycwlngacvd4a0w.r",
+      "fileOffset": 1546210,
+      "fileSize": 854708,
+      "sliceSha256": "00653f0c9ae33e65f51e56df59d2e036c8b1e9a0b2e60f5220599eb4069fcefd",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_6_4.png",
+      "sha256": "17665fb60fed1283d01d3d669b393fe93d6a4a3d3213cbf6b1ebb5243addac42"
+    },
+    {
+      "name": "tex_miniMap_101000_6_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 6524350999601915912,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_6_5",
+      "bundleIndex": 226075,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\twozpm2fycwlngacvd4a0w.r",
+      "fileOffset": 2400918,
+      "fileSize": 844250,
+      "sliceSha256": "d1939d5e639c715fbab2211cf9950a29a5ea0c73532ed52f62cb7316436c9450",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_6_5.png",
+      "sha256": "9b201ee86f26da8e7f6f9b2aa56dd504d11913879cf72b6b8f984c1ea6bcb984"
+    },
+    {
+      "name": "tex_miniMap_101000_6_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -5613087467928108771,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_6_6",
+      "bundleIndex": 226076,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\twozpm2fycwlngacvd4a0w.r",
+      "fileOffset": 3245168,
+      "fileSize": 514560,
+      "sliceSha256": "7b4806a4280682059303b632e185a948b16f15c0e8be1ee771c10004711caf6e",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_6_6.png",
+      "sha256": "2c52d7b58710c95defd40a3fc9b02208bf8bc43b50d64463fff8a5ac13b6ff8f"
+    },
+    {
+      "name": "tex_miniMap_101000_6_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -1387645133657387459,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_6_7",
+      "bundleIndex": 226077,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\twozpm2fycwlngacvd4a0w.r",
+      "fileOffset": 3759728,
+      "fileSize": 696722,
+      "sliceSha256": "6241250b0f6746be8697de39a873faba59ffe7b4bd868e2a3df48ed33e5d6925",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_6_7.png",
+      "sha256": "5cfc6e68f53c49a57e5979dbcff6b185e9682bdd86bcb3b536ea1095340b9ee6"
+    },
+    {
+      "name": "tex_miniMap_101000_7_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3798158857236399214,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_7_0",
+      "bundleIndex": 226078,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\twozpm2fycwlngacvd4a0w.r",
+      "fileOffset": 4456450,
+      "fileSize": 749148,
+      "sliceSha256": "50215331168eb88ae4181b243724cec3a5bc43fbac062c1eeb459433aa62d8c4",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_7_0.png",
+      "sha256": "8b8502129a5dacae5805f72aa10f09e4d1cb6fa698a14e4f9c76e454066a6456"
+    },
+    {
+      "name": "tex_miniMap_101000_7_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 2759125478238251248,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_7_1",
+      "bundleIndex": 226079,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qpeoaonvjnxfare5enmfw.r",
+      "fileOffset": 0,
+      "fileSize": 543517,
+      "sliceSha256": "d8ea8d1dac6eec1ea8acdade85d10529a5c6d967d4b9969b95c6eb2ad1b27ad8",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_7_1.png",
+      "sha256": "dde1c594bab44c5b92f9fb88c8ddd593bdb222bd10e431d0be9f4d039106b1d0"
+    },
+    {
+      "name": "tex_miniMap_101000_7_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -7488484059846031923,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_7_2",
+      "bundleIndex": 226080,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qpeoaonvjnxfare5enmfw.r",
+      "fileOffset": 543517,
+      "fileSize": 626531,
+      "sliceSha256": "19d0a74c7d822993da4eb2e052febc8d9d609ed6ae68930a8a393f12cc6a84d9",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_7_2.png",
+      "sha256": "1957f96c70b90d081058e09cf203f314c67c8ea666f59c6d7e6727cd802a4cd4"
+    },
+    {
+      "name": "tex_miniMap_101000_7_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -2943671295544920823,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_7_3",
+      "bundleIndex": 226081,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qpeoaonvjnxfare5enmfw.r",
+      "fileOffset": 1170048,
+      "fileSize": 811735,
+      "sliceSha256": "7c574ccc386f4ac48fb4aacacc84a8c726d8e7c74417ae87e7ac922abdaf749c",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_7_3.png",
+      "sha256": "0210febeebd8e6963c00d8b9176adc393a907803457dda24e865802af6ee1814"
+    },
+    {
+      "name": "tex_miniMap_101000_7_4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3890983656379253288,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_7_4",
+      "bundleIndex": 226082,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qpeoaonvjnxfare5enmfw.r",
+      "fileOffset": 1981783,
+      "fileSize": 644228,
+      "sliceSha256": "e48a8506e6540d9d375919d4e4e6107e4d39ab94014b851476da2c5c9661c380",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_7_4.png",
+      "sha256": "61fe944774bb8a49ca40ad517c3d1b3b141cb76972c2d916dbc0231c58b52a00"
+    },
+    {
+      "name": "tex_miniMap_101000_7_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -4438817747323192261,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_7_5",
+      "bundleIndex": 226083,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qpeoaonvjnxfare5enmfw.r",
+      "fileOffset": 2626011,
+      "fileSize": 586556,
+      "sliceSha256": "ad01afd240f859789596f709e581bc8fc67c203cabd095ff1e884a285046ca52",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_7_5.png",
+      "sha256": "f11cb488ed82d65d615c78fb9a0c128d2ca69ff21ca821f440315e0a6925bf92"
+    },
+    {
+      "name": "tex_miniMap_101000_7_6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3101729637728018561,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_7_6",
+      "bundleIndex": 226084,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qpeoaonvjnxfare5enmfw.r",
+      "fileOffset": 3212567,
+      "fileSize": 427331,
+      "sliceSha256": "68e7a6ab2b8622e76a1ac4478b3047a8000d175636a8f0a27957ab4383ba5b7a",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_7_6.png",
+      "sha256": "19bf41ebe8136d838ac49133eea3415a7eba6a3afcc1901b488dba90499518fd"
+    },
+    {
+      "name": "tex_miniMap_101000_7_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4086699032207087538,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_101000_tex_minimap_101000_7_7",
+      "bundleIndex": 226085,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\qpeoaonvjnxfare5enmfw.r",
+      "fileOffset": 3639898,
+      "fileSize": 593257,
+      "sliceSha256": "d644c31d7171a3664168946b69618987831e9bac5156f5f71ee9b21afaeaad87",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000_7_7.png",
+      "sha256": "bb94da9808ffbe442e4c659f71484298a9b1668cc787df774e2462757194fbda"
+    },
+    {
+      "name": "tex_miniMap_100000",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -1138411685571365978,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_tex_minimap_100000",
+      "bundleIndex": 226154,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\mdygkvy41aysr470z8tmha.r",
+      "fileOffset": 0,
+      "fileSize": 3993193,
+      "sliceSha256": "05fbf4d7bb89f2649d02991e5f227e33536c396144a3fb7f618f7880fdb6a53f",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_100000.png",
+      "sha256": "9bf62335b019fbb53064c296c5321be02cb95e79c4df75c3b6504e092ea2037a"
+    },
+    {
+      "name": "tex_miniMap_101000",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": 4837342428629586202,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_tex_minimap_101000",
+      "bundleIndex": 226159,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\s9tlvyjsala5cjndftnjw.r",
+      "fileOffset": 0,
+      "fileSize": 4027697,
+      "sliceSha256": "f2e2e5b986fba006c689323971b8341267a6e15bd4f9e6f818097c5a633296e6",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_101000.png",
+      "sha256": "67b139e2683eef5a7e5d97167f834fb769d0be122192104f1abcec52e24a89db"
+    },
+    {
+      "name": "tex_miniMap_200000",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "textureFormat": 25,
+      "pathId": -3498082624019587419,
+      "logicalName": "d_assets_resourcesassets_ui_texture_minimap_tex_minimap_200000",
+      "bundleIndex": 226163,
+      "packPath": "C:\\AP\\AzurPromilia\\AzurPromilia_Game\\AzurPromilia_Data\\StreamingAssets\\.res\\default_package\\dl3dorekmh73kk24ocyqq.r",
+      "fileOffset": 0,
+      "fileSize": 3946051,
+      "sliceSha256": "624fc2bbfc51376f8e82da6c28c2f5ba8d917f40c0d2dc1d5a3b14e295f966cd",
+      "output": "work/cbt3-maps/source-textures/tex_miniMap_200000.png",
+      "sha256": "e80e5a43acc39210ee1bf35b0976267eebb47d39858259ceb8faeb520fac38be"
+    }
+  ]
+}

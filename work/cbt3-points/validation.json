@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "clientVersion": "0.3.0.6",
+  "packageVersion": "2160028",
+  "liveClientPayloadSha256": "c3014f9e9f1dfb4a257fda8ee956601b50ed1c40782dfc0ec8ce9843f27e6de6",
+  "decodedContainerSha256": "6f5354f66e27120a523ed46abbed1bcd418e99c6c0afd2e52d554b671bb23167",
+  "maps": [
+    {
+      "map": "shalulu",
+      "totalRows": 862,
+      "points": 252,
+      "inBounds": 250,
+      "skipped": 610,
+      "named": 227,
+      "addedToRuntime": 22,
+      "removedFromRuntime": 543,
+      "sourceFilesChecked": 26,
+      "transformChanged": []
+    },
+    {
+      "map": "xinaya",
+      "totalRows": 9164,
+      "points": 7203,
+      "inBounds": 7167,
+      "skipped": 1961,
+      "named": 6487,
+      "addedToRuntime": 3184,
+      "removedFromRuntime": 4539,
+      "sourceFilesChecked": 26,
+      "transformChanged": []
+    },
+    {
+      "map": "fulisi",
+      "totalRows": 7046,
+      "points": 5886,
+      "inBounds": 5876,
+      "skipped": 1160,
+      "named": 5489,
+      "addedToRuntime": 1582,
+      "removedFromRuntime": 1382,
+      "sourceFilesChecked": 26,
+      "transformChanged": []
+    }
+  ]
+}

@@ -36,7 +36,7 @@ MIN_REFINED_CONFIDENCE = 0.52
 MIN_HOMOGRAPHY_INLIERS = 18
 MAX_TRACK_SIFT_DIMENSION = 1280
 MAX_CONSECUTIVE_FLOW_FRAMES = 10
-LOCAL_REFERENCE_ZOOMS = (8, 7)
+LOCAL_REFERENCE_ZOOMS = (7,)
 MAX_LOCAL_TILES_BY_ZOOM = {
     8: 196,
     7: 144,
@@ -54,13 +54,13 @@ MAP_CONFIGS = {
     "shalulu": {
         "label": "夏露露村",
         "type": "image",
-        "image": "maps/shalulu.png",
+        "image": "maps/cbt3-2160028/shalulu.png",
         "bounds": [[0, 0], [2048, 2048]],
     },
     "xinaya": {
         "label": "新芽山谷",
         "type": "tileLayer",
-        "tileUrl": "https://wiki-dev-patch-oss.oss-cn-hangzhou.aliyuncs.com/res/ap/map/xysg/cbt2/G/{z}/tile-{x}_{y}.png",
+        "tileUrl": "maps/cbt3-2160028/xinaya/{z}/tile-{x}_{y}.png",
         "zoom": 6,
         "maxZoom": 8,
         "tileSize": 256,
@@ -69,7 +69,7 @@ MAP_CONFIGS = {
     "fulisi": {
         "label": "弗利斯",
         "type": "tileLayer",
-        "tileUrl": "https://wiki-dev-patch-oss.oss-cn-hangzhou.aliyuncs.com/res/ap/map/fls/cbt2/G/{z}/tile-{x}_{y}.png",
+        "tileUrl": "maps/cbt3-2160028/fulisi/{z}/tile-{x}_{y}.png",
         "zoom": 6,
         "maxZoom": 8,
         "tileSize": 256,
@@ -87,7 +87,7 @@ def project_root_from_args(args):
 
 
 def cache_root(project_root):
-    return project_root / "overlay" / "cache" / "vision"
+    return project_root / "overlay" / "cache" / "vision" / "cbt3-2160028"
 
 
 def get_config_bounds(project_root, map_id):
@@ -372,6 +372,8 @@ def build_tile_mosaic(project_root, map_id, zoom, tile_range, paths, progress=Fa
     for y in range(tile_range["minY"], tile_range["maxY"] + 1):
         for x in range(tile_range["minX"], tile_range["maxX"] + 1):
             tile_url = config["tileUrl"].format(z=zoom, x=x, y=y)
+            if not tile_url.startswith(("https://", "http://")):
+                tile_url = (project_root / tile_url).resolve().as_uri()
             tile_path = tile_dir / f"tile-{x}_{y}.png"
             try:
                 if download_tile(tile_url, tile_path):

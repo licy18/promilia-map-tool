@@ -269,7 +269,8 @@ function loadMap(mapId, keepZoom = false) {
             tileLayer = L.tileLayer(config.tileUrl, {
                 minZoom: nativeMinZoom,
                 maxZoom: nativeMaxZoom,
-                maxNativeZoom: nativeMaxZoom,
+                maxNativeZoom: typeof config.maxNativeZoom === 'number'
+                    ? getLeafletZoomValue(config, config.maxNativeZoom) : nativeMaxZoom,
                 tileSize: config.tileSize || 256,
                 noWrap: true,
                 bounds: tileLayerBounds,

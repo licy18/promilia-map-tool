@@ -1,0 +1,102 @@
+{
+  "100000": [
+    {
+      "swap": true,
+      "flipX": false,
+      "flipY": false,
+      "mse": 0.6088053385416666
+    },
+    {
+      "swap": true,
+      "flipX": true,
+      "flipY": false,
+      "mse": 2780.2845052083335
+    },
+    {
+      "swap": false,
+      "flipX": true,
+      "flipY": true,
+      "mse": 2861.4474589029946
+    },
+    {
+      "swap": false,
+      "flipX": false,
+      "flipY": false,
+      "mse": 2870.3427759806314
+    },
+    {
+      "swap": false,
+      "flipX": true,
+      "flipY": false,
+      "mse": 3270.443957010905
+    },
+    {
+      "swap": false,
+      "flipX": false,
+      "flipY": true,
+      "mse": 3271.1286290486655
+    },
+    {
+      "swap": true,
+      "flipX": false,
+      "flipY": true,
+      "mse": 3307.1618677775064
+    },
+    {
+      "swap": true,
+      "flipX": true,
+      "flipY": true,
+      "mse": 3780.4366607666016
+    }
+  ],
+  "101000": [
+    {
+      "swap": true,
+      "flipX": false,
+      "flipY": false,
+      "mse": 0.7066574096679688
+    },
+    {
+      "swap": true,
+      "flipX": false,
+      "flipY": true,
+      "mse": 4298.608632405599
+    },
+    {
+      "swap": true,
+      "flipX": true,
+      "flipY": false,
+      "mse": 4744.255406697591
+    },
+    {
+      "swap": false,
+      "flipX": true,
+      "flipY": true,
+      "mse": 5121.322270711263
+    },
+    {
+      "swap": true,
+      "flipX": true,
+      "flipY": true,
+      "mse": 5166.285354614258
+    },
+    {
+      "swap": false,
+      "flipX": false,
+      "flipY": false,
+      "mse": 5206.868146260579
+    },
+    {
+      "swap": false,
+      "flipX": false,
+      "flipY": true,
+      "mse": 5319.256441752116
+    },
+    {
+      "swap": false,
+      "flipX": true,
+      "flipY": false,
+      "mse": 5319.3118896484375
+    }
+  ]
+}

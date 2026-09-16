@@ -4,7 +4,8 @@ const shared = require('./src/shared');
 
 const mapIds = ['shalulu', 'xinaya', 'fulisi'];
 const rect = { x: 100, y: 80, width: 1200, height: 900 };
-const searchTerms = ['乌咪', '保龄球', '解救苗鸡', '飞空艇', '修复电梯'];
+// 三测已删除或禁用旧修复电梯点；只要求当前版本存在的搜索样本。
+const searchTerms = ['乌咪', '保龄球', '解救苗鸡', '飞空艇'];
 let failed = false;
 
 function readDataset(mapId) {
@@ -14,6 +15,10 @@ function readDataset(mapId) {
 
 for (const mapId of mapIds) {
   const dataset = readDataset(mapId);
+  if (dataset.points.some(point => point.raw.initStatus !== 0)) {
+    console.error(`${mapId}: default-disabled or unknown-state point in runtime dataset`);
+    failed = true;
+  }
   const inBounds = dataset.points.filter(point => point.inBounds && point.map);
   if (inBounds.length !== dataset.counts.inBounds) {
     console.error(`${mapId}: counts.inBounds mismatch: ${inBounds.length} !== ${dataset.counts.inBounds}`);

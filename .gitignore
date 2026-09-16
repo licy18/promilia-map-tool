@@ -30,6 +30,12 @@ cache/
 maps/*.png
 maps/*.jpg
 maps/**/*.png
+!maps/cbt3-2160028/**/*.png
+
+# 三测提取中间文件；可发布地图及来源清单保留在 maps/cbt3-2160028
+work/cbt3-maps/source-textures/
+work/cbt3-maps/*preview.png
+work/cbt3-maps/native-overviews.jpg
 
 # Node
 node_modules/

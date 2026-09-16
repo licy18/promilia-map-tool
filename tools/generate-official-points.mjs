@@ -1,10 +1,19 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const projectRoot = process.cwd();
 const azprRoot = process.env.AZPR_ROOT || 'C:/PC2/Codex/AzPr';
-const tableRoot = path.join(azprRoot, 'Assets/ResourcesAssets/Config/NewTable');
-const langRoot = path.join(azprRoot, 'Assets/ResourcesLang/chs/Table');
+const assetsRoot = process.env.AZPR_ASSETS_ROOT || path.join(azprRoot, 'Assets_CN_PC_0.3.0.6_2160028_NATIVE_20260915');
+const tableRoot = path.join(assetsRoot, 'ResourcesAssets/Config/NewTable');
+const langRoot = path.join(assetsRoot, 'ResourcesLang/chs/Table');
+const sourceFiles = new Map();
+
+function readSource(filePath) {
+    const bytes = fs.readFileSync(filePath);
+    sourceFiles.set(path.relative(assetsRoot, filePath).replaceAll('\\', '/'), crypto.createHash('sha256').update(bytes).digest('hex'));
+    return JSON.parse(bytes.toString('utf8'));
+}
 
 const MAP_TARGETS = {
     shalulu: {
@@ -143,7 +152,7 @@ function inferElementFromIcon(icon) {
 
 function readTable(name) {
     const filePath = path.join(tableRoot, name);
-    const table = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+    const table = readSource(filePath);
     if (!Array.isArray(table.rows)) {
         throw new Error(`${name} does not contain rows[]`);
     }
@@ -152,9 +161,9 @@ function readTable(name) {
 
 function readRows(root, name) {
     const filePath = path.join(root, name);
-    if (!fs.existsSync(filePath)) return [];
-    const table = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-    return Array.isArray(table.rows) ? table.rows : [];
+    const table = readSource(filePath);
+    if (!Array.isArray(table.rows)) throw new Error(`${filePath} does not contain rows[]`);
+    return table.rows;
 }
 
 function buildTextMap(name) {
@@ -419,7 +428,7 @@ function buildCaptureInfo(row, refs, captureContext, worldResourceById) {
                 const sourceKey = groupRef.randomGroupId
                     ? `random:${groupRef.randomGroupId}:${groupRef.randomSourceField || ''}`
                     : `fixed:${groupRef.sourceField}`;
-                const key = `${petId}\0${sourceKey}`;
+                const key = `${petId}\0${sourceKey}\0${groupRef.randomTimeKey || '0'}`;
                 const probability = Number.isFinite(Number(groupRef.probability)) ? Number(groupRef.probability) : null;
                 if (!entriesByKey.has(key)) {
                     entriesByKey.set(key, {
@@ -1326,6 +1335,10 @@ function buildDataset(targetKey) {
     const skipped = [];
 
     worldMap.rows.forEach(row => {
+        if (row.initStatus !== 0) {
+            skipped.push({ id: row.id, reason: row.initStatus === 1 ? 'default_disabled' : 'unknown_init_status', raw: row });
+            return;
+        }
         const position = parseVector(row.position, 3);
         if (!position) {
             skipped.push({ id: row.id, reason: 'invalid_position' });
@@ -1408,6 +1421,12 @@ function buildDataset(targetKey) {
             capture,
             raw: {
                 id: row.id,
+                initStatus: row.initStatus,
+                appearCond: row.appearCond,
+                disappearCond: row.disappearCond,
+                initialCompleteState: row.initialCompleteState,
+                aiTree: row.aiTree,
+                fsm: row.fsm,
                 cityId: row.cityId,
                 position: row.position,
                 rotation: row.rotation,
@@ -1523,7 +1542,10 @@ function buildDataset(targetKey) {
         mapId: target.mapId,
         sceneId: target.sceneId,
         worldAreaId: target.worldAreaId,
-        sourceRoot: azprRoot,
+        sourceRoot: assetsRoot,
+        sourceVersion: 'CN-PC-0.3.0.6-2160028-CBT3',
+        sourceHashes: Object.fromEntries(sourceFiles),
+        pointPolicy: 'Only initStatus=0; configured positions, runtime conditions are not evaluated.',
         sources: {
             worldmap: `Assets/ResourcesAssets/Config/NewTable/${worldMapName}`,
             worldArea: 'Assets/ResourcesAssets/Config/NewTable/world_area.json'

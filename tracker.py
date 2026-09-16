@@ -29,7 +29,7 @@ DEFAULT_CONTROL_HOST = "127.0.0.1"
 DEFAULT_CONTROL_PORT = 8766
 MIN_HOMOGRAPHY_INLIERS = 10
 MAX_REPROJECTION_ERROR = 7.0
-LOCAL_REFERENCE_ZOOMS = (8, 7)
+LOCAL_REFERENCE_ZOOMS = (7,)
 LOCAL_TILE_LIMITS = {8: 196, 7: 144}
 LOCAL_TILE_MARGINS = {8: 2, 7: 1}
 
@@ -37,7 +37,7 @@ MAP_CONFIGS = {
     "shalulu": {
         "label": "夏露露村",
         "type": "image",
-        "image": "maps/shalulu.png",
+        "image": "maps/cbt3-2160028/shalulu.png",
         "width": 2048,
         "height": 2048,
         "bounds": [[0, 0], [2048, 2048]],
@@ -47,7 +47,7 @@ MAP_CONFIGS = {
     "xinaya": {
         "label": "新芽山谷",
         "type": "tileLayer",
-        "tileUrl": "https://wiki-dev-patch-oss.oss-cn-hangzhou.aliyuncs.com/res/ap/map/xysg/cbt2/G/{z}/tile-{x}_{y}.png",
+        "tileUrl": "maps/cbt3-2160028/xinaya/{z}/tile-{x}_{y}.png",
         "globalZoom": 6,
         "maxZoom": 8,
         "tileSize": 256,
@@ -58,7 +58,7 @@ MAP_CONFIGS = {
     "fulisi": {
         "label": "弗利斯",
         "type": "tileLayer",
-        "tileUrl": "https://wiki-dev-patch-oss.oss-cn-hangzhou.aliyuncs.com/res/ap/map/fls/cbt2/G/{z}/tile-{x}_{y}.png",
+        "tileUrl": "maps/cbt3-2160028/fulisi/{z}/tile-{x}_{y}.png",
         "globalZoom": 6,
         "maxZoom": 8,
         "tileSize": 256,
@@ -257,7 +257,7 @@ def normalize_bounds(bounds):
 
 
 def tracker_cache_root():
-    return PROJECT_ROOT / "cache" / "tracker"
+    return PROJECT_ROOT / "cache" / "tracker" / "cbt3-2160028"
 
 
 def reference_root(map_id):
@@ -374,6 +374,8 @@ def build_tile_mosaic(map_id, zoom, tile_range, paths, progress=False):
     for y in range(tile_range["minY"], tile_range["maxY"] + 1):
         for x in range(tile_range["minX"], tile_range["maxX"] + 1):
             tile_url = config["tileUrl"].format(z=zoom, x=x, y=y)
+            if not tile_url.startswith(("https://", "http://")):
+                tile_url = (PROJECT_ROOT / tile_url).resolve().as_uri()
             tile_path = tile_dir / f"tile-{x}_{y}.png"
             try:
                 if download_tile(tile_url, tile_path):
