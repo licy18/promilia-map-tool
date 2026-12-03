@@ -1,5 +1,5 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const context={document:{readyState:'loading',addEventListener(){}},localStorage:{getItem:()=>null,setItem(){}},dispatchEvent(){},CustomEvent:class{}};
+const context={document:{readyState:'loading',addEventListener(){}},localStorage:{getItem:()=>null,setItem(){}},dispatchEvent(){},addEventListener(){},CustomEvent:class{}};
 context.window=context;vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../js/map-meter-grid.js'),'utf8'),context);
 const grid=context.MapMeterGrid;
 test('fresh profile is opt-in and unsupported map has no assumed scale',()=>{
