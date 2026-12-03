@@ -74,7 +74,7 @@
   return {enabled};
  }
  function mountMain(){
-  if(typeof map==='undefined'||typeof currentMapId==='undefined')return;
+  if(main||typeof map==='undefined'||!map||typeof currentMapId==='undefined')return;
   main=createController(map);
   const label=document.createElement('label');label.className='map-meter-grid-controls';label.style.cssText='display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0;font-size:14px;line-height:1.6;cursor:pointer';
   const input=document.createElement('input');input.type='checkbox';input.id='map-meter-grid-enabled';input.style.cssText='width:18px;height:18px;flex:0 0 auto';
@@ -82,7 +82,7 @@
   const note=document.createElement('small');note.style.cssText='flex-basis:100%;opacity:.8';
   label.title='按游戏XZ水平坐标每50米绘制，每250米加粗';label.append(input,text,note);
   const anchor=document.getElementById('desktop-pin-controls')||document.querySelector('#map-select')?.closest('.map-switcher')||document.querySelector('#map-select')?.closest('.section');
-  if(anchor)anchor.append(label);
+  if(anchor)anchor.append(label);else document.querySelector('#map-select')?.closest('.map-picker')?.after(label);
   input.onchange=()=>save(input.checked);
   const refresh=()=>{
    const supported=!!areas[currentMapId];input.checked=enabled;input.disabled=!supported;
@@ -96,5 +96,6 @@
  }
  root.MapMeterGrid=Object.freeze({geometry,createController,save,settings:()=>({enabled}),state:()=>main?.state()||null});
  const start=()=>setTimeout(mountMain,0);
+ root.addEventListener('promilia:map-ready',mountMain);
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })(window);
