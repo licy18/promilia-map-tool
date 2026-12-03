@@ -1,0 +1,401 @@
+{
+  "schema": "promilia-asset-licensing/1",
+  "date": "2026-12-03",
+  "default": "未明确列为原创的素材不适用原创图标许可；更具体的原声明优先。",
+  "dataScope": "CC-BY-NC-4.0 仅覆盖有权授权的整理编排及原创贡献，不独占原始事实，不覆盖游戏或第三方内容。",
+  "gameRights": "游戏开发商、发行商及其他相关权利人保留权利；裁剪/缩放/格式转换不构成再授权。",
+  "entries": [
+    {
+      "path": "assets/game-map-icons/astraxiom.png",
+      "sha256": "ed5ae7ac87a6417bf732526af712d0212039c2bd3ba62111c687cc296bd1c514",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_310054.png",
+      "sha256": "a6799478743fb12721aabf48afc11273cc815dbcbc8bad300f1585b2d6750656",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320007.png",
+      "sha256": "63c77ecc68cd6289a469c6f1d7051e2b98dd4266a74730d34956a7a2c865fb15",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320008.png",
+      "sha256": "e225a014a960821c755d261a85c3cc754850f1d4c06cca6953fc5a80e7b336c1",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320009.png",
+      "sha256": "ee0cda5726c3b67da492f677ad4874c914cf753c651635337af9804d2c6fa45f",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320010.png",
+      "sha256": "a52822d7db5c3c31435f146c51eee07cbee09ee6b53a9b6ad46a9978405907ae",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320011.png",
+      "sha256": "057c2565e507e1bc41abedd1c6eb3ba178f312bd4b4790abb02ea7a96386ff87",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320012.png",
+      "sha256": "6b20d2f157e85b2dc3cb2430546ee989b0e17f1f4365b004c330be965a03ce3a",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320013.png",
+      "sha256": "6ed4ac6b8a3bca67b221ef64716c6826f6673a857127ee0dba3180071313d140",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320014.png",
+      "sha256": "b001dd69692748bba38eb47d5e1bcfabe3f615009971362ebd32c7b648507ca3",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320015.png",
+      "sha256": "25a7bf024490f2ba01b59d3550bf965bdfeb788d8dd9c1cca7ed228b39a03747",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320016.png",
+      "sha256": "9bb85c2198eb6d563d7b63b0a155071fe0c05280dc98e365ae9cffa5169068d8",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320017.png",
+      "sha256": "02a2d9964f2f72c18411b86e0f1fc9147c0929386639798490a895bcb27da9f6",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320018.png",
+      "sha256": "07b4c8d4fbd6c74ca97c4486329757093d56f53c7cf8b04e188e8b4024aaac90",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320019.png",
+      "sha256": "3bc039d18e1679303fed0fc698edb209efdb87e5e85296bbfe9a35ca77a4285d",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320020.png",
+      "sha256": "2a661063a6da6c9e4b9807e409619722c134dbcc9caae68d05c3fe2d3f829813",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_320023.png",
+      "sha256": "8bff767a6538fa3fab4f97a05a32d267eecd0b9c873d6757a5e59ebea6935402",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_400062.png",
+      "sha256": "f293be6a5ff461a3f3263c89073ca92462c3710fe405ca325884140ef230f384",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_400064.png",
+      "sha256": "cccdd92800f0d3205325e475a78134584cb8252a04f2374cc15129257e7c7961",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_400065.png",
+      "sha256": "5f33e157a1dcd889ec7d53a4a4f09664096ad38eaa226538564b22ceb58c6dd5",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_400069.png",
+      "sha256": "170baa3fd3e687998b86616cd0ba15fbcd00f5951f73a48b48606d3b72a2480b",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_400074.png",
+      "sha256": "4c4b61f55c81b18b8345f13a5bf16530ee46ad1330a05b2275c35c24e8279ea6",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_400079.png",
+      "sha256": "1b85838e4cb4dcd31ba5ee98015c37b48cc1741eb1083a1d77ff4a02ce0c4a8c",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_400085.png",
+      "sha256": "460f7c8b442ca78df62b3da33316a466cf0b766a08a10e080b49e6852cefd85a",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_400092.png",
+      "sha256": "6b2a30cc3c0d9de9aadda182c8c5c43f3d7a4b2fa8edf4f4b061a9b327a969c4",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/boss/tex_icon_mapnode_boss_01.png",
+      "sha256": "05d9c25c87f177fc572414a307bb8eb3a984a9543a0c93a26215718feac081d6",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/box.png",
+      "sha256": "fa32c4f4bc24856b3eed14e3df4e6588c89a87aac40d0505e528f0a5ed0d9f27",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/pins/altar-part.png",
+      "sha256": "fac9818791ad890c925888724fae82071bec10e2f5634631f78565c564403f81",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "map_marks/tex_icon_mapnode_biaoji5.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/astraxiom.png",
+      "sha256": "03a5ae5231b4680a28c04fef59d39bc85a04c3e897642dc8d5a1570f84020ed0",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "star/tex_icon_mapnode_oculus.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/boss.svg",
+      "sha256": "4ae7fb979251025ef9b4ef09a41a6f7e622af7acd350b1a02ed674148e91f337",
+      "kind": "project-original",
+      "license": "CC-BY-NC-4.0",
+      "source": "星原档案室／普罗米利亚星图贡献者"
+    },
+    {
+      "path": "assets/game-map-icons/pins/challenge.png",
+      "sha256": "ed9794e1fa4f290760d655070583d73f8e24eb3f02d040cde3de4e19959f6989",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "challenge/tex_icon_mapnode_playable_01.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/check.png",
+      "sha256": "71ab4e2aa2220fd0b8695a7f20b663dd13b32c573cb51278ebc89ff4eb5f9f80",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "map_marks/tex_areamap_checkicon_white.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/chest.png",
+      "sha256": "67aef1e49dd14e3382c9cee73b44771edb58d9443ff2e57271e48dfe61449243",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "chest/tex_icon_mapnode_box.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/egg.png",
+      "sha256": "09dd74a16db8e29be63aef3aef94dce41c1f91415a44f698c441772c83fd95a4",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "refresh_egg/tex_icon_mapnode_qiboegg.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/kibo-puzzle.png",
+      "sha256": "cff2da300bb5ae292f506d92bd764f5e26cd99551c20a89a79432efc4ea56287",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "kibo_puzzle/tex_icon_mapnode_playable_02.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/kibo.png",
+      "sha256": "e7eeb97bf898d62d524d6f4a89b867dc1fb4ebd7d547adddb293e3dc5a89c54d",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "kibo/tex_icon_mapnode_qibo.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/other-play.png",
+      "sha256": "1c1dbf4ea8c0ae151db382bbd2953cf0d039228896d6f2ac175b6247efa768ed",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "challenge/tex_icon_mapnode_explore.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/pending-task.png",
+      "sha256": "6ac98e3ea2541037277497064ffbb74c5cdc8715786fa82620fadd4fbc31bfd7",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "map_marks/tex_worldinteractive_icon_yiwen.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/reading.png",
+      "sha256": "daf49aa50a6081ccaa514619a5973e5ae3f138e9589d41ba1ff8f2400012d314",
+      "kind": "third-party",
+      "license": "CC-BY-4.0",
+      "source": "vendor/fontawesome/webfonts/fa-solid-900.woff2; fa-book-open (U+F518)"
+    },
+    {
+      "path": "assets/game-map-icons/pins/repair.png",
+      "sha256": "bea5c3258bb8d5153f1ca630a1890fe696be9f7e615e39ae3052f2500bd3d160",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "repair/tex_areamap_hammer.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/resource-crop.svg",
+      "sha256": "3ab429527071ea3d8ac86b7dd5a4f892965ed170a6f53c7b8eaae64d76a74157",
+      "kind": "project-original",
+      "license": "CC-BY-NC-4.0",
+      "source": "星原档案室／普罗米利亚星图贡献者"
+    },
+    {
+      "path": "assets/game-map-icons/pins/resource-ore.svg",
+      "sha256": "ce01c0fbd608c5437656c5f9a25df19390ee491d794dcbbd4285e132bed5498f",
+      "kind": "project-original",
+      "license": "CC-BY-NC-4.0",
+      "source": "星原档案室／普罗米利亚星图贡献者"
+    },
+    {
+      "path": "assets/game-map-icons/pins/resource-plant.svg",
+      "sha256": "fd57e2f4c17f664adf3e5469694fd2ffd92243627eaab43c28c90117fe8b3b97",
+      "kind": "project-original",
+      "license": "CC-BY-NC-4.0",
+      "source": "星原档案室／普罗米利亚星图贡献者"
+    },
+    {
+      "path": "assets/game-map-icons/pins/resource-wood.svg",
+      "sha256": "2ab4e02e9c6a950a6c80203d17584f14bf176218115b4b4e251c2c4e9249acc9",
+      "kind": "project-original",
+      "license": "CC-BY-NC-4.0",
+      "source": "星原档案室／普罗米利亚星图贡献者"
+    },
+    {
+      "path": "assets/game-map-icons/pins/scene-reference.png",
+      "sha256": "8816ab4036c4d0a5fdf1c90de1bcc3ddb42dc65b66ed297f6552b7393ebede31",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "map_marks/tex_areamap_icon_location.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/sidequest.png",
+      "sha256": "957d8eefaf26892691b539c4b9dc06f5eb8453a7c974b279dd4bed6cfa302c82",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "sidequest/tex_icon_mapnode_zhixian_op.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/task-point.png",
+      "sha256": "1fa995aee5872ed73ca349c90697d5e127eba81a1ff9f030c0bcf3b39fb65a15",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "task_points/tex_icon_mapnode_mubiao.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/teleport-portal.png",
+      "sha256": "c570c59e4e645f67ed33c136993d96d276f2b80061a235f7217b3d7e061fc585",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "teleport/tex_worldinteractive_icon_transfer.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/teleport-simple.png",
+      "sha256": "8d8352030dff7d974284efa54a4c2b6be48466079b16fbef69a12c4a9294469f",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "teleport/tex_icon_mapnode_cjcsd.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/teleport-star.png",
+      "sha256": "47b6455f004eb30cce7fbda8c2213b2e9c97c9572ff76223cf1ca70ee0156aa7",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "teleport/tex_icon_mapnode_csd.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/viewpoint.png",
+      "sha256": "3321a0c8c0c448c5ee2373119b55d8c46f37aa1f4e6a310b9da4ea72a4ea0b5e",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "viewpoint/tex_dungeon_btn_cam.png"
+    },
+    {
+      "path": "assets/game-map-icons/pins/wumi.png",
+      "sha256": "bcd271e2070bc04a84bb82c3f786a7a5bce95fc8a25b63cb464342be3795a718",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "wumi/tex_icon_mapnode_wumi.png"
+    },
+    {
+      "path": "assets/game-map-icons/playable_01.png",
+      "sha256": "40fa5779f59adbc7d7ffc20d72d492bea91f3d72bf1a0c9df760e79210a040c9",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/playable_02.png",
+      "sha256": "c1c1c17ca2aa7f27b1c941220846e0b5e15c680231f892ad7a208557a8793e65",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/repair.png",
+      "sha256": "c7ed8475da18e18ec8659499a18f28cb0c24015643b1efd586f2233b0e361050",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    },
+    {
+      "path": "assets/game-map-icons/wumi.png",
+      "sha256": "63f1a1d7f70ad0a733bf404704398d6c2bb25a4fc038644ccbe2500c1d311ad9",
+      "kind": "game-derived",
+      "license": "LicenseRef-Game-Rights-Reserved",
+      "source": "《蓝色星原：旅谣》游戏原素材；既有来源记录优先"
+    }
+  ]
+}
