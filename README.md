@@ -3,7 +3,7 @@
 > 🗺️ 一个轻量级的本地游戏地图标记工具，本地存储标记数据；新芽山谷和弗利斯多层地图会在线加载瓦片。
 
 [![GitHub Release](https://img.shields.io/github/v/release/licy18/promilia-map-tool?style=flat-square)](https://github.com/licy18/promilia-map-tool/releases)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/code-MIT-blue.svg?style=flat-square)](licensing/MIT.txt) [![Data License](https://img.shields.io/badge/data-CC_BY--NC_4.0-green.svg?style=flat-square)](LICENSE-DATA.md)
 [![Made with 🐸](https://img.shields.io/badge/made%20with-%F0%9F%90%B8-green.svg?style=flat-square)](https://github.com/licy18/promilia-map-tool)
 
 **📦 GitHub:** https://github.com/licy18/promilia-map-tool  
@@ -699,7 +699,11 @@ https://your-site.com#index.html#data=eyJtYXJrZXJzIjpbXX0=
 
 ## 📄 许可
 
-本项目为个人工具，可自由使用和修改。
+本项目采用分离许可：有权授权的原创代码采用 **MIT**；有权授权的点位整理、编排、原创标注及修正成果和明确标记的原创图标采用 **CC BY-NC 4.0**，允许署名、非商业性使用及修改，不授权收费及其他商业利用。
+
+游戏原始素材及加工版版权归游戏开发商、发行商及其他相关权利人，不纳入本项目的 MIT 或 CC 再授权。第三方组件、字体与图标保留原许可；yoyo-gate 上游尚未明确独立许可的代码不擅自归入 MIT。
+
+详见 [许可与素材来源](licensing/README.md)、[点位数据许可](LICENSE-DATA.md)和[第三方声明](THIRD-PARTY-NOTICES.md)。图标来源清单记录当前桌面发行版，具体文件以原声明和对应哈希为准；源码历史版本可能不包含其中所有素材。
 
 ---
 
